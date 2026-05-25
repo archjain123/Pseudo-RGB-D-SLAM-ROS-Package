@@ -1,0 +1,38 @@
+# Camera Intrinsic Parameters
+# Calibrate using: ros2 run camera_calibration cameracalibrator.py --size 8x6 --square 0.03 image:=/camera/image_raw camera:=/camera
+
+camera:
+  # Image resolution
+  image_width: 640
+  image_height: 480
+  
+  # Focal lengths and principal point
+  fx: 616.0         # Intrinsic camera matrix (typical for VGA)
+  fy: 616.0
+  cx: 320.0         # Principal point
+  cy: 240.0
+  
+  # Distortion coefficients
+  k1: 0.0           # Radial distortion
+  k2: 0.0
+  p1: 0.0           # Tangential distortion
+  p2: 0.0
+  k3: 0.0           # Additional radial distortion
+
+# Camera mounting on drone
+camera_frame:
+  # Position relative to IMU (meters)
+  position_x: 0.05
+  position_y: 0.0
+  position_z: -0.02
+  
+  # Orientation (quaternion relative to IMU)
+  orientation_x: 0.0
+  orientation_y: 0.0
+  orientation_z: 0.0
+  orientation_w: 1.0
+
+# Rolling shutter compensation
+rolling_shutter:
+  enabled: true
+  readout_time: 0.033  # Full frame readout (for 30 FPS camera)

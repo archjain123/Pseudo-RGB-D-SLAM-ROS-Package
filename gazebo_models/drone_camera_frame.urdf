@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<!--
+Gazebo model for drone with forward-facing camera and IMU
+Used for simulation testing of the SLAM package
+-->
+
+<robot name="quadrotor_camera" xmlns:xacro="http://www.ros.org/xacro">
+  
+  <!-- Properties -->
+  <xacro:property name="camera_name" value="camera_front"/>
+  <xacro:property name="imu_name" value="imu"/>
+  
+  <!-- Drone body (placeholder - would be real drone URDF) -->
+  <link name="base_link">
+    <inertial>
+      <mass value="1.0"/>
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0"/>
+    </inertial>
+  </link>
+  
+  <!-- Camera link -->
+  <link name="camera_link">
+    <visual>
+      <geometry>
+        <box size="0.1 0.1 0.1"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <mass value="0.05"/>
+      <inertia ixx="0.0001" iyy="0.0001" izz="0.0001" ixy="0.0" ixz="0.0" iyz="0.0"/>
+    </inertial>
+  </link>
+  
+  <!-- Camera mounting -->
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_link"/>
+    <origin xyz="0.05 0.0 -0.02" rpy="0 0 0"/>
+  </joint>
+  
+  <!-- IMU link -->
+  <link name="imu_link">
+    <inertial>
+      <mass value="0.02"/>
+      <inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0.0" ixz="0.0" iyz="0.0"/>
+    </inertial>
+  </link>
+  
+  <!-- IMU mounting -->
+  <joint name="imu_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="imu_link"/>
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  </joint>
+  
+</robot>

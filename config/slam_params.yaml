@@ -1,0 +1,91 @@
+# ORB-SLAM3 Parameters
+# Adapted for monocular + IMU fusion on laptop/Jetson
+
+slam:
+  # System type
+  system_type: "monocular"  # Options: monocular, stereo, rgbd
+  imu_enabled: true
+  
+  # Camera configuration
+  camera:
+    type: "perspective"     # Camera model
+    width: 640
+    height: 480
+  
+  # Feature detection and tracking
+  features:
+    detector_type: "orb"    # Feature detector (fast, brief)
+    max_features: 1000      # Max features per frame (balance: robustness vs speed)
+    scale_factor: 1.2       # Image pyramid scale
+    n_levels: 8             # Number of image pyramid levels
+    ini_th: 20              # Initial FAST threshold
+    min_th: 7               # Minimum FAST threshold
+    ini_fast_px: 10         # Initial FAST: pixels
+    ini_th_fast: 20         # For FAST corners
+    min_th_fast: 5          # Minimum threshold
+  
+  # Tracking thresholds (adaptive based on tracking state)
+  tracking:
+    # Keyframe Insertion thresholds
+    th_keyframes: 0         # Force keyframe every N frames (0 = adaptive)
+    th_rot: 15              # Rotation threshold (degrees) for keyframe
+    th_trans: 0.5           # Translation threshold (meters) for keyframe
+    
+    # Tracking quality thresholds
+    th_mono_outliers: 100   # Outliers for monocular tracking
+    th_stereo_outliers: 100 # Outliers for stereo tracking
+    
+    # Initial pose estimation
+    th_depth_close: 40      # Depth close threshold
+    th_depth_close_ratio: 0.9
+  
+  # IMU pre-integration
+  imu_fusion:
+    use_imu: true
+    n_max_frames: 30        # Max frames for initialization
+    noise_gyr_in_vio: 1e-4  # Gyroscope noise (rad/s)
+    noise_acc_in_vio: 2e-3  # Accelerometer noise (m/s^2)
+    imu_freq: 200           # IMU frequency (Hz)
+  
+  # Loop closure (disabled by default - computationally expensive)
+  loop_closure:
+    enabled: false          # Disable for real-time drone operation
+    min_keyframes: 10       # Minimum keyframes before loop closure
+    min_overlap: 0.7        # Minimum visual overlap for loop candidates
+  
+  # Viewer & visualization
+  viewer:
+    use_pangolin: true      # Use Pangolin for 3D viewer (optional)
+    use_ros_rviz: true      # Publish to Rviz2
+    show_tracking: false    # Show feature tracking visualization
+    fps_limit: 30           # Viewer FPS limit
+
+# Scale recovery (monocular only)
+scale_recovery:
+  use_barometer: false      # Use barometer for altitude reference
+  barometer_variance: 1.0   # Barometer measurement variance (m^2)
+  
+  # IMU-based scale initialization
+  use_gravity: true         # Use gravity from accelerometer
+  gravity_variance: 0.01    # Variance of gravity estimate
+  
+  # Bootstrap through known motion
+  bootstrap_distance: 1.0   # Travel at least 1m before scale estimate
+
+# ROS parameters
+ros:
+  odom_frame: "odom"
+  camera_frame: "camera_link"
+  imu_frame: "imu_link"
+  map_frame: "map"
+  
+  publish_rate: 30          # SLAM output publish rate (Hz)
+  tf_broadcast: true        # Publish tf transforms
+  
+  # Topic names
+  topics:
+    image_raw: "/camera/image_raw"
+    camera_info: "/camera/info"
+    imu_data: "/imu/data"
+    odometry: "/odometry/filtered"
+    keyframe_map: "/slam/keyframe_map"

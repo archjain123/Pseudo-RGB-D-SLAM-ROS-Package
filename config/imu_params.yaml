@@ -1,0 +1,60 @@
+# IMU Calibration Parameters
+# Calibrate using allan_variance or manufacturer specifications
+
+imu:
+  rate: 200          # IMU sampling rate (Hz)
+  
+  # Accelerometer calibration
+  accelerometer:
+    # Scale factors (typically close to 1.0 after factory calibration)
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    
+    # Bias (m/s^2, typically calibrated at rest)
+    bias_x: 0.0
+    bias_y: 0.0
+    bias_z: 0.0
+    
+    # Noise density (m/s^2/sqrt(Hz))
+    noise_density: 0.001
+    
+    # Bias instability (m/s^3)
+    bias_instability: 0.0001
+  
+  # Gyroscope calibration
+  gyroscope:
+    # Scale factors
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    
+    # Bias (rad/s, estimated online)
+    bias_x: 0.0
+    bias_y: 0.0
+    bias_z: 0.0
+    
+    # Noise density (rad/s/sqrt(Hz))
+    noise_density: 0.0001
+    
+    # Bias instability (rad/s^2)
+    bias_instability: 0.00001
+
+# IMU-Camera time synchronization
+time_sync:
+  # Maximum allowed time offset (seconds)
+  max_dt: 0.01
+  
+  # Frame-to-measurement latency (compensation)
+  latency: 0.0
+
+# Integration settings
+integration:
+  # Use IMU accelerometer for scale recovery
+  use_accelerometer_scale: true
+  
+  # Use barometer (if available) for altitude scale
+  use_barometer: false
+  
+  # Gravity magnitude (m/s^2) - used for scale recovery
+  gravity_magnitude: 9.81
