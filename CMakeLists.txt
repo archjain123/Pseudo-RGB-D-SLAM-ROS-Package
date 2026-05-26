@@ -1,6 +1,9 @@
 cmake_minimum_required(VERSION 3.16)
 project(pseudo_rgbd_slam)
 
+# Add cmake directory to module path
+list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
+
 # Require C++17 for ROS 2 Humble
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +33,33 @@ find_package(rosidl_default_generators REQUIRED)
 # Find external dependencies
 find_package(OpenCV REQUIRED)
 find_package(Eigen3 REQUIRED)
+
+# Option to use ORB-SLAM3 when available
+option(USE_ORB_SLAM3 "Enable ORB-SLAM3 integration (requires ORB-SLAM3 library present)" OFF)
+if(USE_ORB_SLAM3)
+  if(NOT DEFINED ORB_SLAM3_ROOT)
+    message(STATUS "USE_ORB_SLAM3 enabled but ORB_SLAM3_ROOT not set. Attempting auto-detection...")
+    set(ORB_SLAM3_ROOT "~/ORB_SLAM3")
+  endif()
+  
+  # Use our custom find module
+  find_package(ORB_SLAM3 QUIET)
+  
+  if(ORB_SLAM3_FOUND)
+    message(STATUS "ORB-SLAM3 found: ${ORB_SLAM3_LIBRARY}")
+    include_directories(${ORB_SLAM3_INCLUDE_DIRS})
+    add_definitions(-DHAVE_ORB_SLAM3)
+    set(ORB_SLAM3_LINK_LIBS ${ORB_SLAM3_LIBRARIES})
+  else()
+    message(WARNING "USE_ORB_SLAM3=ON but ORB-SLAM3 not found. Falling back to internal SLAMManager.\n"
+                    "  To enable ORB-SLAM3, set -DORB_SLAM3_ROOT=/path/to/ORB_SLAM3\n"
+                    "  See ORB_SLAM3_INTEGRATION.md for details.")
+    set(ORB_SLAM3_LINK_LIBS "")
+  endif()
+else()
+  message(STATUS "ORB-SLAM3 integration disabled. Using internal SLAMManager.")
+  set(ORB_SLAM3_LINK_LIBS "")
+endif()
 
 # Optional: CUDA support (for Jetson deployment)
 if(ENABLE_CUDA)
@@ -63,6 +93,7 @@ set(SLAM_SOURCES
   src/slam_manager.cpp
   src/imu_fusion.cpp
   src/scale_recovery.cpp
+  src/orb_adapter.cpp
 )
 
 # Add main SLAM node
@@ -86,6 +117,7 @@ ament_target_dependencies(slam_node
 target_link_libraries(slam_node
   ${OpenCV_LIBS}
   Eigen3::Eigen
+  ${ORB_SLAM3_LINK_LIBS}
 )
 
 # Add camera driver node
@@ -141,6 +173,11 @@ install(DIRECTORY scripts/
 # Install gazebo models
 install(DIRECTORY gazebo_models/
   DESTINATION share/${PROJECT_NAME}/gazebo_models
+)
+
+# Install cmake modules  
+install(DIRECTORY cmake/
+  DESTINATION share/${PROJECT_NAME}/cmake
 )
 
 # Install custom messages
