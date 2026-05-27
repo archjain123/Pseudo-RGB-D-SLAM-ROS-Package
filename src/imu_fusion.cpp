@@ -6,7 +6,7 @@ namespace pseudo_rgbd_slam {
 
 IMUFusion::IMUFusion()
     : bias_estimate_() {
-  preintegration_.covariance = Eigen::Matrix9f::Identity() * 0.01f;
+  preintegration_.covariance = Eigen::Matrix<float, 9, 9>::Identity() * 0.01f;
 }
 
 void IMUFusion::SetNoiseParameters(float gyro_noise_density,
@@ -42,7 +42,7 @@ IMUFusion::PreintegrationResult IMUFusion::GetPreintegration() const {
 void IMUFusion::Reset() {
   measurement_buffer_.clear();
   preintegration_ = PreintegrationResult();
-  preintegration_.covariance = Eigen::Matrix9f::Identity() * 0.01f;
+  preintegration_.covariance = Eigen::Matrix<float, 9, 9>::Identity() * 0.01f;
   is_initialized_ = false;
   first_measurement_time_ = 0.0;
 }

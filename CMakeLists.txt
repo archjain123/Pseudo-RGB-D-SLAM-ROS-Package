@@ -31,7 +31,7 @@ find_package(camera_info_manager REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 
 # Find external dependencies
-find_package(OpenCV REQUIRED)
+find_package(OpenCV 4 REQUIRED)
 find_package(Eigen3 REQUIRED)
 
 # Option to use ORB-SLAM3 when available
@@ -84,7 +84,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 # Include directories
 include_directories(
   include
-  ${OPENCV_INCLUDE_DIRS}
+  ${OpenCV_INCLUDE_DIRS}
   ${EIGEN3_INCLUDE_DIR}
 )
 
@@ -143,8 +143,13 @@ ament_target_dependencies(imu_node
   geometry_msgs
   std_msgs
   Eigen3
+  OpenCV
 )
-target_link_libraries(imu_node Eigen3::Eigen)
+target_link_libraries(imu_node
+  ${OpenCV_LIBS}
+  Eigen3::Eigen
+  ${ORB_SLAM3_LINK_LIBS}
+)
 
 # Install executables
 install(TARGETS
@@ -167,7 +172,6 @@ install(DIRECTORY config/
 # Install scripts
 install(DIRECTORY scripts/
   DESTINATION lib/${PROJECT_NAME}/scripts
-  PERMISSIONS OWNER_EXECUTE OWNER_READ OWNER_WRITE GROUP_EXECUTE GROUP_READ
 )
 
 # Install gazebo models
@@ -194,8 +198,9 @@ if(BUILD_TESTING)
     rclcpp
     sensor_msgs
     Eigen3
+    OpenCV
   )
-  target_link_libraries(test_sync Eigen3::Eigen)
+  target_link_libraries(test_sync ${OpenCV_LIBS} Eigen3::Eigen)
   
   # Test: IMU fusion correctness
   ament_add_gtest(test_imu_fusion test/test_imu_fusion.cpp ${SLAM_SOURCES})
@@ -203,8 +208,9 @@ if(BUILD_TESTING)
     rclcpp
     sensor_msgs
     Eigen3
+    OpenCV
   )
-  target_link_libraries(test_imu_fusion Eigen3::Eigen)
+  target_link_libraries(test_imu_fusion ${OpenCV_LIBS} Eigen3::Eigen)
   
   # Benchmark: latency and CPU profiling
   add_executable(benchmark_laptop test/benchmark_laptop.cpp ${SLAM_SOURCES})

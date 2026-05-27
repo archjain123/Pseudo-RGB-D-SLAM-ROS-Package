@@ -50,8 +50,8 @@ class SLAMManager {
     // Velocity
     Eigen::Vector3f velocity = Eigen::Vector3f::Zero();
     
-    // Covariance
-    Eigen::Matrix6f covariance = Eigen::Matrix6f::Identity() * 0.1f;
+    // Covariance (6x6: 3x3 rotation + 3x3 position)
+    Eigen::Matrix<float, 6, 6> covariance = Eigen::Matrix<float, 6, 6>::Identity() * 0.1f;
     
     // Tracking status and quality
     enum TrackingState {

@@ -32,8 +32,8 @@ class IMUFusion {
     Eigen::Vector3f delta_position = Eigen::Vector3f::Zero();
     Eigen::Vector3f delta_velocity = Eigen::Vector3f::Zero();
     
-    // Covariance of pre-integration
-    Eigen::Matrix9f covariance = Eigen::Matrix9f::Identity();
+    // Covariance of pre-integration (9x9: 3x3 rotation, 3x3 velocity, 3x3 position)
+    Eigen::Matrix<float, 9, 9> covariance = Eigen::Matrix<float, 9, 9>::Identity();
     
     // IMU bias estimates
     BiasEstimate bias_estimate;

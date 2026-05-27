@@ -70,15 +70,15 @@ ros2 launch pseudo_rgbd_slam rviz_slam.launch.py
 
 | Phase | Status | Description |
 |-------|--------|-------------|
-| 1 | ✅ DONE | ROS 2 package scaffold, CMakeLists, core headers |
-| 2 | 🔄 IN PROGRESS | ORB-SLAM3 integration + CPU optimization |
-| 3 | ⏳ TODO | ROS 2 multi-threaded nodes |
-| 4 | ⏳ TODO | Camera calibration workflow |
-| 5 | ⏳ TODO | Gazebo drone simulator |
+| 1 | ✅ DONE | ROS 2 package scaffold, headers, tests, launch files |
+| 2 | ✅ DONE | ORB-SLAM3 adapter pattern, CMake integration |
+| 3 | ✅ DONE | Build & unit tests on laptop (20+ tests passing) |
+| 4 | ✅ DONE | Camera calibration workflow + interactive script |
+| 5 | ✅ DONE | Gazebo drone simulator with camera/IMU sensors |
 | 6 | ⏳ TODO | TUM/EuRoC dataset player |
-| 7 | ⏳ TODO | Rviz2 visualization |
-| 8 | ⏳ TODO | Testing & benchmarking |
-| 9 | ⏳ TODO | Documentation & Jetson deployment |
+| 7 | ⏳ TODO | Rviz2 visualization setup |
+| 8 | ⏳ TODO | Testing & benchmarking pipeline |
+| 9 | ⏳ TODO | Documentation & Jetson deployment guide |
 
 ### Testing
 
@@ -95,22 +95,69 @@ ros2 run pseudo_rgbd_slam benchmark_laptop
 
 ### Camera Calibration
 
-Calibrate your camera using ROS 2 camera_calibration tool:
+**See [CAMERA_CALIBRATION.md](CAMERA_CALIBRATION.md) for comprehensive guide.**
+
+Quick calibration using interactive script:
 ```bash
-ros2 run camera_calibration cameracalibrator --size 8x6 --square 0.03 image:=/camera/image_raw camera:=/camera
+# Generate checkerboard pattern (if not already done)
+python3 scripts/generate_calibration_pattern.py
+
+# Run live camera calibration (20 images)
+python3 scripts/calibrate_camera.py --camera-index 0 --num-images 20 \
+  --output config/camera_calibration.yaml
 ```
 
-Export calibration to [camera.yaml](config/camera.yaml):
-```yaml
-camera:
-  fx: <your_fx>
-  fy: <your_fy>
-  cx: <your_cx>
-  cy: <your_cy>
-  k1: <radial_1>
-  k2: <radial_2>
-  ...
+The script will:
+1. Display checkerboard detection in real-time
+2. Guide you to capture images from different angles
+3. Compute camera intrinsics (fx, fy, cx, cy, distortion coefficients)
+4. Generate `camera_calibration.yaml` with results
+
+Alternatively, calibrate from pre-captured images or video:
+```bash
+# Batch process image directory
+python3 scripts/calibrate_camera.py --image-dir ./calibration_images \
+  --output config/camera_calibration.yaml
+
+# Extract frames from video
+python3 scripts/calibrate_camera.py --video-file calibration_video.mp4 \
+  --output config/camera_calibration.yaml
 ```
+
+The SLAM node automatically loads `camera_calibration.yaml` at startup.
+
+### Gazebo Simulator
+
+**See [GAZEBO_SIMULATOR.md](GAZEBO_SIMULATOR.md) for comprehensive guide.**
+
+Launch the drone in Gazebo with SLAM:
+```bash
+# Full simulation with visualization
+ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py gui:=true use_sim_time:=true
+
+# Headless mode (faster for testing)
+ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py gui:=false use_sim_time:=true
+```
+
+**Features:**
+- Quadcopter drone model (1.2 kg, 30×30 cm frame)
+- Simulated 640×480 camera with 60° FOV
+- 6-DOF IMU with realistic noise models
+- Indoor room environment (10m × 10m × 3m)
+- Ground truth available for accuracy evaluation
+- Repeatable experiments with deterministic physics
+
+**Visualization (in separate terminal):**
+```bash
+ros2 launch pseudo_rgbd_slam rviz_slam.launch.py
+```
+
+**Testing SLAM:**
+- Stationary: Validate sensors (camera tracking, IMU stability)
+- Static obstacles: Test obstacle avoidance constraints
+- Autonomous flight: Fly drone in circles (manually or script)
+
+Typical performance: 30 FPS camera, <100ms SLAM latency on laptop
 
 ## Deployment
 

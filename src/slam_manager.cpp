@@ -25,11 +25,11 @@ SLAMManager::SLAMManager(const Config& config)
 
 SLAMManager::~SLAMManager() = default;
 
-State::TrackingState SLAMManager::ProcessFrame(const cv::Mat& image,
-                                               double timestamp) {
+SLAMManager::State::TrackingState SLAMManager::ProcessFrame(const cv::Mat& image,
+                                                           double timestamp) {
   if (image.empty()) {
-    current_state_.tracking_state = State::LOST;
-    return State::LOST;
+    current_state_.tracking_state = SLAMManager::State::LOST;
+    return SLAMManager::State::LOST;
   }
 
   // Detect and compute ORB features
@@ -53,19 +53,19 @@ State::TrackingState SLAMManager::ProcessFrame(const cv::Mat& image,
 
     // Update tracking state
     if (matches.size() > 50) {
-      current_state_.tracking_state = State::TRACKING;
+      current_state_.tracking_state = SLAMManager::State::TRACKING;
       current_state_.tracking_quality = std::min(1.0f, matches.size() / 100.0f);
     } else if (matches.size() > 20) {
-      current_state_.tracking_state = State::TRACKING;
+      current_state_.tracking_state = SLAMManager::State::TRACKING;
       current_state_.tracking_quality = 0.5f;
     } else {
-      current_state_.tracking_state = State::LOST;
+      current_state_.tracking_state = SLAMManager::State::LOST;
       current_state_.tracking_quality = 0.0f;
     }
   } else {
     // First frame or no descriptors
-    if (current_state_.tracking_state == State::NOT_INITIALIZED) {
-      current_state_.tracking_state = State::INITIALIZING;
+    if (current_state_.tracking_state == SLAMManager::State::NOT_INITIALIZED) {
+      current_state_.tracking_state = SLAMManager::State::INITIALIZING;
     }
   }
 
@@ -75,7 +75,7 @@ State::TrackingState SLAMManager::ProcessFrame(const cv::Mat& image,
   last_descriptors_ = descriptors.clone();
   current_state_.timestamp = timestamp;
 
-  if (current_state_.tracking_state == State::TRACKING) {
+  if (current_state_.tracking_state == SLAMManager::State::TRACKING) {
     MaybeCreateKeyframe();
   }
 
@@ -97,7 +97,7 @@ std::vector<Eigen::Vector3f> SLAMManager::GetSparseMap() const {
 
 void SLAMManager::Reset() {
   current_state_ = State();
-  current_state_.tracking_state = State::NOT_INITIALIZED;
+  current_state_.tracking_state = SLAMManager::State::NOT_INITIALIZED;
   last_image_.release();
   last_keypoints_.clear();
   last_descriptors_.release();
