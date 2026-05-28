@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "pseudo_rgbd_slam__rs",
+		"source" : "build/pseudo_rgbd_slam/pseudo_rgbd_slam__rs"
+	}
+}

@@ -1,0 +1,63 @@
+# Gazebo Simulated Camera Configuration
+# These parameters define noise and distortion models for the simulated camera
+
+gazebo_camera:
+  # Simulated camera specifications
+  name: "quadrotor/camera_front"
+  
+  # Image specifications
+  width: 640
+  height: 480
+  fps: 30
+  format: "RGB8"
+  
+  # Lens distortion (Gazebo camera model)
+  focal_length: 656.0       # Focal length in pixels (similar to real cameras)
+  principal_point_x: 320.0
+  principal_point_y: 240.0
+  
+  # Gaussian blur (motion blur simulation)
+  blur:
+    enabled: true
+    sigma: 0.5              # Standard deviation in pixels
+  
+  # Noise model (typical for small drone cameras)
+  noise:
+    enabled: true
+    
+    # Gaussian pixel noise
+    gaussian_enabled: true
+    gaussian_mean: 0.0
+    gaussian_std: 0.1       # 0.1 is typical for VGA cameras
+    
+    # Poisson noise (shot noise from sensor)
+    poisson_enabled: false  # Usually negligible for small images
+
+gazebo_imu:
+  # IMU noise parameters (aligned with typical Bosch BMI088)
+  name: "quadrotor/imu"
+  
+  # Reference frame
+  body_frame: "base_link"
+  
+  # Accelerometer noise
+  accelerometer:
+    noise_type: "gaussian"
+    mean: 0.0
+    stddev: 0.01            # m/s^2 (Allan variance)
+  
+  # Rate gyroscope noise
+  gyroscope:
+    noise_type: "gaussian"
+    mean: 0.0
+    stddev: 0.001           # rad/s
+  
+  # Gravity reference
+  gravity: 9.81
+
+# Publishing configuration
+gazebo_publishers:
+  camera_topic: "/camera/image_raw"
+  camera_info_topic: "/camera/info"
+  imu_topic: "/imu/data"
+  publish_rate: 30

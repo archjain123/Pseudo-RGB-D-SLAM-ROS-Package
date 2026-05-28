@@ -1,0 +1,338 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+-- Found camera_info_manager: 3.1.12 (/opt/ros/humble/share/camera_info_manager/cmake)
+-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") 
+-- ORB-SLAM3 integration disabled. Using internal SLAMManager.
+-- Building without CUDA (CPU mode)
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam
+[  1%] Generating C code for ROS interfaces
+[  2%] Generating Rust code for ROS interfaces
+[  4%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[  5%] Generating C++ code for ROS interfaces
+[  8%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  8%] Building CXX object CMakeFiles/benchmark_laptop.dir/test/benchmark_laptop.cpp.o
+[ 10%] Building CXX object CMakeFiles/benchmark_laptop.dir/src/slam_manager.cpp.o
+[ 11%] Building CXX object CMakeFiles/benchmark_laptop.dir/src/imu_fusion.cpp.o
+[ 13%] Building CXX object CMakeFiles/benchmark_laptop.dir/src/scale_recovery.cpp.o
+[ 14%] Building CXX object CMakeFiles/camera_driver_node.dir/src/camera_driver_node.cpp.o
+[ 16%] Building CXX object CMakeFiles/benchmark_laptop.dir/src/orb_adapter.cpp.o
+[ 16%] Built target ament_cmake_python_copy_pseudo_rgbd_slam
+running egg_info
+creating pseudo_rgbd_slam.egg-info
+writing pseudo_rgbd_slam.egg-info/PKG-INFO
+writing dependency_links to pseudo_rgbd_slam.egg-info/dependency_links.txt
+writing top-level names to pseudo_rgbd_slam.egg-info/top_level.txt
+writing manifest file 'pseudo_rgbd_slam.egg-info/SOURCES.txt'
+reading manifest file 'pseudo_rgbd_slam.egg-info/SOURCES.txt'
+writing manifest file 'pseudo_rgbd_slam.egg-info/SOURCES.txt'
+[ 16%] Built target ament_cmake_python_build_pseudo_rgbd_slam_egg
+[ 17%] Building C object CMakeFiles/pseudo_rgbd_slam__rosidl_generator_c.dir/rosidl_generator_c/pseudo_rgbd_slam/msg/detail/odometry_with_quality__functions.c.o
+[ 17%] Built target pseudo_rgbd_slam__rs
+[ 17%] Built target pseudo_rgbd_slam__cpp
+[ 19%] Generating C++ type support for eProsima Fast-RTPS
+[ 20%] Generating C++ type support dispatch for ROS interfaces
+[ 22%] Generating C++ introspection for ROS interfaces
+[ 23%] Linking C shared library libpseudo_rgbd_slam__rosidl_generator_c.so
+[ 23%] Built target pseudo_rgbd_slam__rosidl_generator_c
+[ 25%] Generating C introspection for ROS interfaces
+[ 26%] Generating C type support for eProsima Fast-RTPS
+[ 27%] Building CXX object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/pseudo_rgbd_slam/msg/odometry_with_quality__type_support.cpp.o
+[ 29%] Building CXX object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/pseudo_rgbd_slam/msg/detail/dds_fastrtps/odometry_with_quality__type_support.cpp.o
+[ 30%] Building CXX object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.cpp.o
+[ 32%] Building C object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.c.o
+[ 33%] Linking C shared library libpseudo_rgbd_slam__rosidl_typesupport_introspection_c.so
+[ 35%] Building CXX object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support_c.cpp.o
+[ 35%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_c
+[ 36%] Generating C type support dispatch for ROS interfaces
+[ 38%] Linking CXX static library libgtest_main.a
+[ 39%] Linking CXX shared library libpseudo_rgbd_slam__rosidl_typesupport_cpp.so
+[ 39%] Built target gtest_main
+[ 39%] Built target pseudo_rgbd_slam__rosidl_typesupport_cpp
+[ 41%] Linking CXX shared library libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp.so
+[ 42%] Linking CXX shared library libpseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.so
+[ 42%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp
+[ 42%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp
+[ 44%] Building CXX object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_c.dir/rosidl_typesupport_c/pseudo_rgbd_slam/msg/odometry_with_quality__type_support.cpp.o
+[ 45%] Linking CXX shared library libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_c.so
+[ 47%] Linking CXX shared library libpseudo_rgbd_slam__rosidl_typesupport_c.so
+[ 47%] Built target pseudo_rgbd_slam__rosidl_typesupport_c
+[ 47%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c
+[ 47%] Built target pseudo_rgbd_slam
+[ 48%] Generating Python code for ROS interfaces
+[ 50%] Building CXX object CMakeFiles/slam_node.dir/src/slam_manager.cpp.o
+[ 51%] Building CXX object CMakeFiles/imu_node.dir/src/imu_node.cpp.o
+[ 52%] Building CXX object CMakeFiles/slam_node.dir/src/slam_node.cpp.o
+[ 54%] Building CXX object CMakeFiles/imu_node.dir/src/slam_manager.cpp.o
+[ 55%] Building CXX object CMakeFiles/imu_node.dir/src/imu_fusion.cpp.o
+[ 57%] Building CXX object CMakeFiles/imu_node.dir/src/scale_recovery.cpp.o
+[ 58%] Building CXX object CMakeFiles/imu_node.dir/src/orb_adapter.cpp.o
+[ 60%] Building CXX object CMakeFiles/slam_node.dir/src/imu_fusion.cpp.o
+[ 61%] Building CXX object CMakeFiles/slam_node.dir/src/scale_recovery.cpp.o
+[ 61%] Built target pseudo_rgbd_slam__py
+[ 63%] Building CXX object CMakeFiles/slam_node.dir/src/orb_adapter.cpp.o
+[ 64%] Building C object CMakeFiles/pseudo_rgbd_slam__rosidl_generator_py.dir/rosidl_generator_py/pseudo_rgbd_slam/msg/_odometry_with_quality_s.c.o
+[ 66%] Linking C shared library rosidl_generator_py/pseudo_rgbd_slam/libpseudo_rgbd_slam__rosidl_generator_py.so
+[ 66%] Built target pseudo_rgbd_slam__rosidl_generator_py
+[ 67%] Building C object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 69%] Linking C shared library rosidl_generator_py/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[ 69%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c__pyext
+[ 70%] Building C object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 72%] Linking C shared library rosidl_generator_py/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[ 72%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_c__pyext
+[ 73%] Building C object CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_c.c.o
+[ 75%] Linking CXX executable benchmark_laptop
+[ 76%] Linking C shared library rosidl_generator_py/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[ 76%] Built target pseudo_rgbd_slam__rosidl_typesupport_c__pyext
+[ 76%] Built target benchmark_laptop
+[ 77%] Linking CXX executable imu_node
+[ 77%] Built target imu_node
+[ 79%] Linking CXX static library libgtest.a
+[ 79%] Built target gtest
+[ 83%] Building CXX object CMakeFiles/test_sync.dir/src/slam_manager.cpp.o
+[ 85%] Building CXX object CMakeFiles/test_sync.dir/src/imu_fusion.cpp.o
+[ 85%] Building CXX object CMakeFiles/test_imu_fusion.dir/test/test_imu_fusion.cpp.o
+[ 85%] Building CXX object CMakeFiles/test_imu_fusion.dir/src/orb_adapter.cpp.o
+[ 88%] Building CXX object CMakeFiles/test_imu_fusion.dir/src/imu_fusion.cpp.o
+[ 89%] Building CXX object CMakeFiles/test_sync.dir/src/scale_recovery.cpp.o
+[ 89%] Building CXX object CMakeFiles/test_imu_fusion.dir/src/slam_manager.cpp.o
+[ 91%] Building CXX object CMakeFiles/test_imu_fusion.dir/src/scale_recovery.cpp.o
+[ 92%] Building CXX object CMakeFiles/test_sync.dir/test/test_sync.cpp.o
+[ 94%] Building CXX object CMakeFiles/test_sync.dir/src/orb_adapter.cpp.o
+[ 95%] Linking CXX executable camera_driver_node
+[ 95%] Built target camera_driver_node
+[ 97%] Linking CXX executable test_imu_fusion
+[ 98%] Linking CXX executable test_sync
+[ 98%] Built target test_imu_fusion
+[ 98%] Built target test_sync
+[100%] Linking CXX executable slam_node
+[100%] Built target slam_node
+-- Install configuration: ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/rosidl_interfaces/pseudo_rgbd_slam
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/odometry_with_quality.h
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__functions.h
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.h
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__struct.h
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__functions.c
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/library_path.sh
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/library_path.dsv
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_generator_c.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/odometry_with_quality.hpp
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__builder.hpp
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.hpp
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__traits.hpp
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__struct.hpp
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/dds_fastrtps
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.c
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_introspection_c.h
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_c.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.cpp
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/pythonpath.sh
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/pythonpath.dsv
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/_odometry_with_quality.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/_odometry_with_quality_s.c
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/__init__.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/libpseudo_rgbd_slam__rosidl_generator_py.so
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/__init__.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+Listing '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam'...
+Compiling '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/__init__.py'...
+Listing '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg'...
+Compiling '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/__init__.py'...
+Compiling '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/_odometry_with_quality.py'...
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_generator_py.so
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_generator_py.so" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/rust_packages/pseudo_rgbd_slam
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg/rmw.rs
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/lib.rs
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg.rs
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/build.rs
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/Cargo.toml
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/msg/OdometryWithQuality.idl
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/msg/OdometryWithQuality.msg
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/slam_node
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/slam_node" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/camera_driver_node
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/camera_driver_node" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/imu_node
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/imu_node" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_gazebo.launch.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_with_rviz.launch.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/calibrate_camera.launch.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam.launch.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/dataset_player.launch.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_dataset.launch.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/rviz_slam.launch.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/gazebo_camera.yaml
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/imu_params.yaml
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/rviz_slam.rviz
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/camera.yaml
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/slam_params.yaml
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/calibrate_camera.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/generate_calibration_pattern.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/dataset_player.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/evaluate_ate.py
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/install_orb_slam3.sh
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/gazebo_world.sdf
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/checkerboard_9x7.png
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/slam_world.sdf
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/drone_with_sensors.urdf
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/drone_camera_frame.urdf
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/FindORB_SLAM3.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/benchmark_laptop
+-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/benchmark_laptop" to ""
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/package_run_dependencies/pseudo_rgbd_slam
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/parent_prefix_path/pseudo_rgbd_slam
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/ament_prefix_path.sh
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/ament_prefix_path.dsv
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/path.sh
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/path.dsv
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.bash
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.sh
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.zsh
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.dsv
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/package.dsv
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/packages/pseudo_rgbd_slam
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cppExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_pyExport.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slamConfig.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slamConfig-version.cmake
+-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/package.xml

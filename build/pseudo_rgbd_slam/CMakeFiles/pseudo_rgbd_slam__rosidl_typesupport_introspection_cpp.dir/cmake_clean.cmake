@@ -1,0 +1,13 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.cpp.o"
+  "CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.cpp.o.d"
+  "libpseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.pdb"
+  "libpseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.so"
+  "rosidl_typesupport_introspection_cpp/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

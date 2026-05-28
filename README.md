@@ -75,8 +75,8 @@ ros2 launch pseudo_rgbd_slam rviz_slam.launch.py
 | 3 | ✅ DONE | Build & unit tests on laptop (20+ tests passing) |
 | 4 | ✅ DONE | Camera calibration workflow + interactive script |
 | 5 | ✅ DONE | Gazebo drone simulator with camera/IMU sensors |
-| 6 | ⏳ TODO | TUM/EuRoC dataset player |
-| 7 | ⏳ TODO | Rviz2 visualization setup |
+| 6 | ✅ DONE | TUM RGB-D & EuRoC dataset player with ROS 2 publishers |
+| 7 | 🔄 IN PROGRESS | Rviz2 visualization setup |
 | 8 | ⏳ TODO | Testing & benchmarking pipeline |
 | 9 | ⏳ TODO | Documentation & Jetson deployment guide |
 
@@ -158,6 +158,32 @@ ros2 launch pseudo_rgbd_slam rviz_slam.launch.py
 - Autonomous flight: Fly drone in circles (manually or script)
 
 Typical performance: 30 FPS camera, <100ms SLAM latency on laptop
+
+## Visualization & Debugging
+
+**See [RVIZ2_VISUALIZATION.md](RVIZ2_VISUALIZATION.md) for comprehensive guide.**
+
+Launch combined SLAM + visualization:
+```bash
+# Webcam input
+ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py source:=camera
+
+# Gazebo simulator
+ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py source:=gazebo gui:=true
+
+# Dataset playback
+ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py \
+  source:=dataset dataset_type:=tum dataset_path:=/path/to/dataset
+```
+
+**Visualization Dashboard includes:**
+- Real-time camera image display
+- SLAM trajectory visualization (green path)
+- Sparse feature map point clouds (3D points)
+- Robot model with sensor frames
+- TF transform tree visualization
+- Ground truth comparison support
+- Performance: 10-20% CPU overhead on laptop
 
 ## Deployment
 

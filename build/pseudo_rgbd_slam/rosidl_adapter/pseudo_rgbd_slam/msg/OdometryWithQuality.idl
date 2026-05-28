@@ -1,0 +1,53 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from pseudo_rgbd_slam/msg/OdometryWithQuality.msg
+// generated code does not contain a copyright notice
+
+#include "nav_msgs/msg/Odometry.idl"
+#include "std_msgs/msg/Header.idl"
+
+module pseudo_rgbd_slam {
+  module msg {
+    struct OdometryWithQuality {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "Standard odometry message")
+      nav_msgs::msg::Odometry odometry;
+
+      @verbatim (language="comment", text=
+        "SLAM-specific quality metrics" "\n"
+        "0.0 = lost, 1.0 = excellent tracking")
+      float tracking_quality;
+
+      @verbatim (language="comment", text=
+        "Number of features currently being tracked")
+      uint32 num_tracked_features;
+
+      @verbatim (language="comment", text=
+        "Number of keyframes in memory")
+      uint32 num_keyframes;
+
+      @verbatim (language="comment", text=
+        "IMU fusion state" "\n"
+        "Whether IMU data is currently fused")
+      boolean imu_available;
+
+      @verbatim (language="comment", text=
+        "Bias estimates")
+      float imu_gyro_bias_x;
+
+      float imu_gyro_bias_y;
+
+      float imu_gyro_bias_z;
+
+      @verbatim (language="comment", text=
+        "Scale estimation" "\n"
+        "Whether metric scale has been estimated")
+      boolean scale_initialized;
+
+      @verbatim (language="comment", text=
+        "Estimated scale if monocular")
+      float scale_factor;
+    };
+  };
+};

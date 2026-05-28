@@ -1,0 +1,360 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-eb79a242f648f01fa0d1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						6,
+						7,
+						8,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						22,
+						23,
+						24,
+						25,
+						26
+					]
+				},
+				{
+					"build" : "pseudo_rgbd_slam__py",
+					"jsonFile" : "directory-pseudo_rgbd_slam__py-870736d6e44600a19fdd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "build/pseudo_rgbd_slam/pseudo_rgbd_slam__py",
+					"targetIndexes" : 
+					[
+						9
+					]
+				},
+				{
+					"build" : "pseudo_rgbd_slam__rs",
+					"jsonFile" : "directory-pseudo_rgbd_slam__rs-237337b6132a2ce7606e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "build/pseudo_rgbd_slam/pseudo_rgbd_slam__rs",
+					"targetIndexes" : 
+					[
+						21
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-a2408fe1a73b92c5e636.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/humble/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "pseudo_rgbd_slam",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_pseudo_rgbd_slam_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_pseudo_rgbd_slam_egg-bddcbae9601f71616e13.json",
+					"name" : "ament_cmake_python_build_pseudo_rgbd_slam_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_pseudo_rgbd_slam::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_pseudo_rgbd_slam-13c42d340ae5564b8b26.json",
+					"name" : "ament_cmake_python_copy_pseudo_rgbd_slam",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "benchmark_laptop::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-benchmark_laptop-86c0f7233d514075ed74.json",
+					"name" : "benchmark_laptop",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera_driver_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera_driver_node-a0d9739c031d8065e8b7.json",
+					"name" : "camera_driver_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-cf1011a66717a2d6b054.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-4cbef400112cade45e00.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "imu_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-imu_node-76cd33f8c0073f2d14dc.json",
+					"name" : "imu_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam-bc45d384f4bec7a3884e.json",
+					"name" : "pseudo_rgbd_slam",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__cpp-7e0f563cc3c630b00c5e.json",
+					"name" : "pseudo_rgbd_slam__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "pseudo_rgbd_slam__py::@4b6568c166146b3fede9",
+					"jsonFile" : "target-pseudo_rgbd_slam__py-aa12aea257e236878185.json",
+					"name" : "pseudo_rgbd_slam__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_generator_c-b93b4414f2e147f5210b.json",
+					"name" : "pseudo_rgbd_slam__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_generator_py-b4c3a60b65abd48ee9ff.json",
+					"name" : "pseudo_rgbd_slam__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_c-685d8a0250e01f06282c.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_c__pyext-b2aa40db46e77ac8062f.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_cpp-739587f9d7d1da38eff9.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c-c84f6fa2f0f8c4cbfd78.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c__pyext-8d32691b88e6a877a2d8.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp-a454ca9eb867a4ff87fd.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_introspection_c-2f9cdb04437e657c689f.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_introspection_c__pyext-3b0e216fc8c7297abb63.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp-8292aa050207885eb530.json",
+					"name" : "pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "pseudo_rgbd_slam__rs::@3323edca8f9589cb0c7f",
+					"jsonFile" : "target-pseudo_rgbd_slam__rs-14f30c3ee2df6d2d2455.json",
+					"name" : "pseudo_rgbd_slam__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pseudo_rgbd_slam_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pseudo_rgbd_slam_uninstall-9667f77c4d01e383bbe5.json",
+					"name" : "pseudo_rgbd_slam_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "slam_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-slam_node-70663e6e68fbc6f01c61.json",
+					"name" : "slam_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_imu_fusion::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_imu_fusion-1906bef8c17802bc8c1b.json",
+					"name" : "test_imu_fusion",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_sync::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_sync-91e7fd2ca1cf432df44d.json",
+					"name" : "test_sync",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e7e5e156251171209364.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam",
+		"source" : "/home/arch/Pseudo RGB-D SLAM ROS Package"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

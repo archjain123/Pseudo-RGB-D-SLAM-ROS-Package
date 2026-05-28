@@ -1,0 +1,6 @@
+{
+  "package_name": "pseudo_rgbd_slam",
+  "non_idl_tuples": [
+    "/home/arch/Pseudo RGB-D SLAM ROS Package:msg/OdometryWithQuality.msg"
+  ]
+}

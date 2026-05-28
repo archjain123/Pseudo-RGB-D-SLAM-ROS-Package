@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schemas/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>pseudo_rgbd_slam</name>
+  <version>0.1.0</version>
+  <description>
+    Pseudo RGB-D SLAM using monocular camera + IMU fusion with ORB-SLAM3.
+    Optimized for drone deployment with ROS 2 and Jetson Orin Nano support.
+  </description>
+  
+  <maintainer email="researcher@drone-company.com">Research Engineer</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <url type="repository">https://github.com/drone-company/pseudo_rgbd_slam</url>
+  <url type="bugtracker">https://github.com/drone-company/pseudo_rgbd_slam/issues</url>
+  <url type="website">https://drone-company.com</url>
+
+  <author email="researcher@drone-company.com">Research Engineer</author>
+
+  <!-- ROS 2 buildtool dependencies -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+  
+  <!-- ROS 2 core dependencies -->
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <depend>sensor_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+
+  <!-- Vision & SLAM dependencies -->
+  <depend>cv_bridge</depend>
+  <depend>image_transport</depend>
+  <depend>camera_info_manager</depend>
+  
+  <!-- External libraries -->
+  <depend>eigen3-dev</depend>
+  <depend>opencv4</depend>
+  
+  <!-- Message generation -->
+  <build_depend>rosidl_default_generators</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <!-- Testing dependencies -->
+  <test_depend>ament_cmake_gtest</test_depend>
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <!-- Optional: Gazebo and visualization -->
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  
+  <!-- ORB-SLAM3 will be built as external dependency (see CMakeLists.txt) -->
+  
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
