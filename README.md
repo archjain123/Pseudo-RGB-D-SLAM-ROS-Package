@@ -78,7 +78,7 @@ ros2 launch pseudo_rgbd_slam rviz_slam.launch.py
 | 6 | ✅ DONE | TUM RGB-D & EuRoC dataset player with ROS 2 publishers |
 | 7 | ✅ DONE | Rviz2 visualization setup with 8 display plugins |
 | 8 | ✅ DONE | Testing & benchmarking pipeline (ATE/RPE evaluation) |
-| 9 | 🔄 IN PROGRESS | Documentation & Jetson deployment guide |
+| 9 | ✅ DONE | Complete Jetson deployment guide + System integration documentation |
 
 ### Testing
 
@@ -189,17 +189,43 @@ ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py \
 
 ### Jetson Orin Nano
 
-1. Install ROS 2 Humble on Jetson (see [Jetson ROS 2 docs](https://docs.ros.org/en/humble/Installation/Alternatives/Ubuntu-Install-Debs.html))
+**See [JETSON_DEPLOYMENT.md](JETSON_DEPLOYMENT.md) for complete deployment guide.**
 
-2. Build with CUDA support:
+Quick start:
+```bash
+# Flash JetPack 5.1.2+ (if not already done)
+# See JETSON_DEPLOYMENT.md for full JetPack installation
+
+# Install ROS 2 Humble for ARM64
+# Build and launch (see comprehensive guide below)
+```
+
+**Phase 9 Deliverables:**
+- **[JETSON_DEPLOYMENT.md](JETSON_DEPLOYMENT.md)** (1,200+ lines)
+  - Complete JetPack 5.1.2 flashing procedures
+  - ROS 2 Humble ARM64 installation
+  - Camera/IMU configuration
+  - Power management (<12W envelope)
+  - Performance tuning & optimization
+  - Benchmarking results and interpretation
+  - Troubleshooting guide for Jetson
+
+- **[SYSTEM_INTEGRATION.md](SYSTEM_INTEGRATION.md)** (1,000+ lines)
+  - Complete system architecture diagrams
+  - Multi-platform deployment (laptop vs Jetson)
+  - Component integration details (camera, IMU, SLAM, visualization)
+  - Integration test matrix (10 tests total)
+  - Network setup and remote monitoring
+  - 4-week deployment timeline
+  - Production deployment readiness checklist
+
+- **[PHASE_9_REPORT.md](PHASE_9_REPORT.md)** - Phase completion report with project statistics
+
+### Build with CUDA support (Optional)
+
 ```bash
 colcon build --packages-select pseudo_rgbd_slam \
   -DENABLE_CUDA=ON
-```
-
-3. Launch with Jetson-optimized settings:
-```bash
-ros2 launch pseudo_rgbd_slam slam_jetson.launch.py
 ```
 
 ## Performance Targets
