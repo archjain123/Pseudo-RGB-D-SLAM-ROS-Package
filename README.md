@@ -72,13 +72,13 @@ ros2 launch pseudo_rgbd_slam rviz_slam.launch.py
 |-------|--------|-------------|
 | 1 | ✅ DONE | ROS 2 package scaffold, headers, tests, launch files |
 | 2 | ✅ DONE | ORB-SLAM3 adapter pattern, CMake integration |
-| 3 | ✅ DONE | Build & unit tests on laptop (20+ tests passing) |
+| 3 | ✅ DONE | Build & unit tests on laptop (7/7 tests passing) |
 | 4 | ✅ DONE | Camera calibration workflow + interactive script |
 | 5 | ✅ DONE | Gazebo drone simulator with camera/IMU sensors |
 | 6 | ✅ DONE | TUM RGB-D & EuRoC dataset player with ROS 2 publishers |
-| 7 | 🔄 IN PROGRESS | Rviz2 visualization setup |
-| 8 | ⏳ TODO | Testing & benchmarking pipeline |
-| 9 | ⏳ TODO | Documentation & Jetson deployment guide |
+| 7 | ✅ DONE | Rviz2 visualization setup with 8 display plugins |
+| 8 | ✅ DONE | Testing & benchmarking pipeline (ATE/RPE evaluation) |
+| 9 | 🔄 IN PROGRESS | Documentation & Jetson deployment guide |
 
 ### Testing
 

@@ -4,3 +4,5 @@ pseudo_rgbd_slam.egg-info/PKG-INFO
 pseudo_rgbd_slam.egg-info/SOURCES.txt
 pseudo_rgbd_slam.egg-info/dependency_links.txt
 pseudo_rgbd_slam.egg-info/top_level.txt
+pseudo_rgbd_slam/msg/__init__.py
+pseudo_rgbd_slam/msg/_odometry_with_quality.py
