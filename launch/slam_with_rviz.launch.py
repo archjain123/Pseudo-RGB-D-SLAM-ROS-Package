@@ -8,6 +8,7 @@ Usage:
 
   # Gazebo simulator with visualization
   ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py source:=gazebo gui:=true
+  ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py source:=gazebo gui:=true use_ignition:=true
 
   # Dataset playback with visualization
   ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py \
@@ -17,10 +18,9 @@ Usage:
 from launch import LaunchDescription
 from launch.actions import IncludeLaunchDescription, DeclareLaunchArgument
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
+from launch.substitutions import LaunchConfiguration, PathJoinSubstitution, PythonExpression
 from launch_ros.substitutions import FindPackageShare
 from launch.conditions import IfCondition
-import os
 
 
 def generate_launch_description():
@@ -61,6 +61,18 @@ def generate_launch_description():
         description='Path to dataset directory'
     )
     
+    declare_use_ignition = DeclareLaunchArgument(
+        'use_ignition',
+        default_value='false',
+        description='Use Ignition Gazebo simulator instead of classic Gazebo'
+    )
+
+    declare_enable_rviz = DeclareLaunchArgument(
+        'enable_rviz',
+        default_value='true',
+        description='Launch RViz2 alongside the SLAM stack'
+    )
+    
     # SLAM launch (normal camera)
     slam_launch = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
@@ -69,7 +81,7 @@ def generate_launch_description():
         launch_arguments={
             'camera_index': LaunchConfiguration('camera_index'),
         }.items(),
-        condition=IfCondition(LaunchConfiguration('source') == 'camera'),
+        condition=IfCondition(PythonExpression(['"', LaunchConfiguration('source'), '" == "camera"'])),
     )
     
     # Gazebo SLAM launch
@@ -80,8 +92,9 @@ def generate_launch_description():
         launch_arguments={
             'gui': LaunchConfiguration('gui'),
             'use_sim_time': 'true',
+            'use_ignition': LaunchConfiguration('use_ignition'),
         }.items(),
-        condition=IfCondition(LaunchConfiguration('source') == 'gazebo'),
+        condition=IfCondition(PythonExpression(['"', LaunchConfiguration('source'), '" == "gazebo"'])),
     )
     
     # Dataset player launch
@@ -93,7 +106,7 @@ def generate_launch_description():
             'dataset_type': LaunchConfiguration('dataset_type'),
             'dataset_path': LaunchConfiguration('dataset_path'),
         }.items(),
-        condition=IfCondition(LaunchConfiguration('source') == 'dataset'),
+        condition=IfCondition(PythonExpression(['"', LaunchConfiguration('source'), '" == "dataset"'])),
     )
     
     # Rviz2 visualization
@@ -102,8 +115,10 @@ def generate_launch_description():
             PathJoinSubstitution([pkg_dir, 'launch', 'rviz_slam.launch.py'])
         ),
         launch_arguments={
-            'use_sim_time': 'true' if LaunchConfiguration('source') == 'gazebo' else 'false',
+            'use_sim_time': PythonExpression(['"', LaunchConfiguration('source'), '" == "gazebo"']),
+            'enable_rviz': LaunchConfiguration('enable_rviz'),
         }.items(),
+        condition=IfCondition(LaunchConfiguration('enable_rviz')),
     )
     
     return LaunchDescription([
@@ -112,6 +127,8 @@ def generate_launch_description():
         declare_gui,
         declare_dataset_type,
         declare_dataset_path,
+        declare_use_ignition,
+        declare_enable_rviz,
         slam_launch,
         gazebo_slam_launch,
         dataset_launch,

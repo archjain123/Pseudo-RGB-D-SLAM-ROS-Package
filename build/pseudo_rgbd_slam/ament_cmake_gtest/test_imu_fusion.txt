@@ -1,0 +1,24 @@
+-- run_test.py: invoking following command in '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam':
+ - /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_imu_fusion --gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml
+
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from IMUFusionTest
+[ RUN      ] IMUFusionTest.AddMeasurement
+[       OK ] IMUFusionTest.AddMeasurement (0 ms)
+[ RUN      ] IMUFusionTest.PreintegrationResult
+[       OK ] IMUFusionTest.PreintegrationResult (0 ms)
+[ RUN      ] IMUFusionTest.BiasEstimate
+[       OK ] IMUFusionTest.BiasEstimate (0 ms)
+[ RUN      ] IMUFusionTest.Reset
+[       OK ] IMUFusionTest.Reset (0 ms)
+[----------] 4 tests from IMUFusionTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 4 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml'
+-- run_test.py: verify result file '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml'

@@ -1,0 +1,201 @@
+[0.008s] Invoking command in '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam': /usr/bin/cmake --build /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam -- -j12 -l12
+[0.092s] [  1%] Built target pseudo_rgbd_slam__rs
+[0.092s] [  7%] Built target gtest_main
+[0.092s] [  8%] Built target pseudo_rgbd_slam__rosidl_generator_c
+[0.092s] [ 10%] Built target pseudo_rgbd_slam__cpp
+[0.092s] [ 13%] Built target gtest
+[0.155s] [ 13%] Built target ament_cmake_python_copy_pseudo_rgbd_slam
+[0.157s] [ 22%] Built target benchmark_laptop
+[0.182s] [ 25%] Built target camera_driver_node
+[0.292s] [ 29%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_c
+[0.296s] [ 33%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp
+[0.299s] [ 38%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c
+[0.300s] [ 42%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp
+[0.309s] [ 47%] Built target pseudo_rgbd_slam__rosidl_typesupport_c
+[0.322s] [ 51%] Built target pseudo_rgbd_slam__rosidl_typesupport_cpp
+[0.328s] [ 69%] Built target test_sync
+[0.328s] [ 69%] Built target test_imu_fusion
+[0.346s] [ 69%] Built target pseudo_rgbd_slam
+[0.370s] [ 70%] Built target pseudo_rgbd_slam__py
+[0.379s] [ 88%] Built target slam_node
+[0.379s] [ 88%] Built target imu_node
+[0.394s] [ 91%] Built target pseudo_rgbd_slam__rosidl_generator_py
+[0.419s] [100%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_c__pyext
+[0.419s] [100%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c__pyext
+[0.420s] [100%] Built target pseudo_rgbd_slam__rosidl_typesupport_c__pyext
+[0.501s] running egg_info
+[0.501s] writing pseudo_rgbd_slam.egg-info/PKG-INFO
+[0.501s] writing dependency_links to pseudo_rgbd_slam.egg-info/dependency_links.txt
+[0.502s] writing top-level names to pseudo_rgbd_slam.egg-info/top_level.txt
+[0.503s] reading manifest file 'pseudo_rgbd_slam.egg-info/SOURCES.txt'
+[0.504s] writing manifest file 'pseudo_rgbd_slam.egg-info/SOURCES.txt'
+[0.533s] [100%] Built target ament_cmake_python_build_pseudo_rgbd_slam_egg
+[0.546s] Invoked command in '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam' returned '0': /usr/bin/cmake --build /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam -- -j12 -l12
+[0.557s] Invoking command in '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam': /usr/bin/cmake --install /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam
+[0.585s] -- Install configuration: ""
+[0.585s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/rosidl_interfaces/pseudo_rgbd_slam
+[0.585s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+[0.585s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/odometry_with_quality.h
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__functions.h
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.h
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__struct.h
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__functions.c
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_generator_c__visibility_control.h
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/library_path.sh
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/library_path.dsv
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_generator_c.so
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+[0.586s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_fastrtps_c.h
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_c.so
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/odometry_with_quality.hpp
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__builder.hpp
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.hpp
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__traits.hpp
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__struct.hpp
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_fastrtps_cpp.hpp
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/dds_fastrtps
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp.so
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+[0.587s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.c
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_introspection_c.h
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_introspection_c.so
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_c.so
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.cpp
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_introspection_cpp.hpp
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.so
+[0.588s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_cpp.so
+[0.589s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/pythonpath.sh
+[0.589s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/pythonpath.dsv
+[0.589s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info
+[0.589s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/top_level.txt
+[0.589s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/PKG-INFO
+[0.589s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.589s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_introspection_c.c
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_c.c
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/_odometry_with_quality.py
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/_odometry_with_quality_s.c
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/__init__.py
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/libpseudo_rgbd_slam__rosidl_generator_py.so
+[0.590s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.591s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/__init__.py
+[0.591s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.614s] Listing '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam'...
+[0.614s] Listing '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg'...
+[0.618s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.618s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.618s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.619s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_generator_py.so
+[0.619s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/rust_packages/pseudo_rgbd_slam
+[0.619s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg/rmw.rs
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/lib.rs
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg.rs
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/build.rs
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/Cargo.toml
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/msg/OdometryWithQuality.idl
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/msg/OdometryWithQuality.msg
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/slam_node
+[0.620s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/camera_driver_node
+[0.621s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/imu_node
+[0.621s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch
+[0.621s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_gazebo.launch.py
+[0.621s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_with_rviz.launch.py
+[0.621s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/calibrate_camera.launch.py
+[0.621s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam.launch.py
+[0.621s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/dataset_player.launch.py
+[0.622s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_dataset.launch.py
+[0.622s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__
+[0.622s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__/slam.launch.cpython-310.pyc
+[0.622s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__/dataset_player.launch.cpython-310.pyc
+[0.622s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__/slam_gazebo.launch.cpython-310.pyc
+[0.622s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__/slam_with_rviz.launch.cpython-310.pyc
+[0.622s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/rviz_slam.launch.py
+[0.622s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config
+[0.622s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/gazebo_camera.yaml
+[0.622s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/imu_params.yaml
+[0.623s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/rviz_slam.rviz
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/camera.yaml
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/slam_params.yaml
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/calibrate_camera.py
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/generate_calibration_pattern.py
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/dataset_player.py
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/evaluate_trajectory.py
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/evaluate_ate.py
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/install_orb_slam3.sh
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/benchmark_suite.py
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/gazebo_world.sdf
+[0.623s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/checkerboard_9x7.png
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/slam_world.sdf
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/drone_with_sensors.urdf
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/drone_camera_frame.urdf
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/FindORB_SLAM3.cmake
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/benchmark_laptop
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/package_run_dependencies/pseudo_rgbd_slam
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/parent_prefix_path/pseudo_rgbd_slam
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/ament_prefix_path.sh
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/ament_prefix_path.dsv
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/path.sh
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/path.dsv
+[0.624s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.bash
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.sh
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.zsh
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.dsv
+[0.625s] -- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/package.dsv
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/packages/pseudo_rgbd_slam
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cExport.cmake
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cExport-noconfig.cmake
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cExport.cmake
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cppExport.cmake
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.625s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cExport.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cExport.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cExport-noconfig.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cppExport.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cppExport.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cppExport-noconfig.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_pyExport.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_pyExport-noconfig.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake-extras.cmake
+[0.626s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.627s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.627s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_libraries-extras.cmake
+[0.627s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_targets-extras.cmake
+[0.627s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.627s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.627s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slamConfig.cmake
+[0.627s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slamConfig-version.cmake
+[0.627s] -- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/package.xml
+[0.629s] Invoked command in '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam' returned '0': /usr/bin/cmake --install /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam

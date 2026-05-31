@@ -2,12 +2,14 @@
 #include "sensor_msgs/msg/image.hpp"
 #include "sensor_msgs/msg/imu.hpp"
 #include "sensor_msgs/msg/point_cloud2.hpp"
+#include "sensor_msgs/msg/point_field.hpp"
 #include "nav_msgs/msg/odometry.hpp"
 #include "geometry_msgs/msg/transform_stamped.hpp"
 #include "tf2_ros/transform_broadcaster.h"
 #include "cv_bridge/cv_bridge.h"
 #include <opencv2/opencv.hpp>
 #include <Eigen/Dense>
+#include <cstring>
 
 #include "pseudo_rgbd_slam/slam_manager.h"
 #include "pseudo_rgbd_slam/imu_fusion.h"
@@ -105,17 +107,37 @@ class SLAMNode : public rclcpp::Node {
       double timestamp = msg->header.stamp.sec +
                         msg->header.stamp.nanosec * 1e-9;
 
+      // Debug: log image info
+      static int frame_count = 0;
+      frame_count++;
+      if (frame_count % 30 == 0) {  // Log every 30 frames
+        RCLCPP_INFO(this->get_logger(),
+                   "Image received: %dx%d, dtype=%d, timestamp=%.3f",
+                   image.cols, image.rows, image.type(), timestamp);
+      }
+
       // Process frame
       auto state = slam_manager_->ProcessFrame(image, timestamp);
+      const auto& curr_state = slam_manager_->GetCurrentState();
 
       // Log tracking status
       if (state == pseudo_rgbd_slam::SLAMManager::State::TRACKING) {
-        RCLCPP_DEBUG(this->get_logger(),
-                    "Tracking: %d features, quality: %.2f",
-                    slam_manager_->GetCurrentState().num_tracked_features,
-                    slam_manager_->GetCurrentState().tracking_quality);
+        RCLCPP_INFO(this->get_logger(),
+                   "Tracking: %d features, quality: %.2f, keyframes: %d",
+                   curr_state.num_tracked_features,
+                   curr_state.tracking_quality,
+                   curr_state.num_keyframes);
+      } else if (state == pseudo_rgbd_slam::SLAMManager::State::INITIALIZING) {
+        if (frame_count % 30 == 0) {
+          RCLCPP_INFO(this->get_logger(),
+                     "Tracking: NOT_INITIALIZED (waiting for first 2 frames)");
+        }
       } else if (state == pseudo_rgbd_slam::SLAMManager::State::LOST) {
-        RCLCPP_WARN(this->get_logger(), "Tracking LOST");
+        if (frame_count % 30 == 0) {
+          RCLCPP_WARN(this->get_logger(),
+                     "Tracking LOST - features: %d (need >20)",
+                     curr_state.num_tracked_features);
+        }
       }
     } catch (const cv_bridge::Exception& e) {
       RCLCPP_ERROR(this->get_logger(), "cv_bridge exception: %s", e.what());
@@ -179,7 +201,46 @@ class SLAMNode : public rclcpp::Node {
     // Publish sparse map (placeholder)
     auto map = slam_manager_->GetSparseMap();
     if (!map.empty()) {
-      // TODO: Convert to PointCloud2 and publish
+      sensor_msgs::msg::PointCloud2 cloud_msg;
+      cloud_msg.header.stamp = odom_msg->header.stamp;
+      cloud_msg.header.frame_id = odom_frame_;
+      cloud_msg.height = 1;
+      cloud_msg.width = static_cast<uint32_t>(map.size());
+      cloud_msg.is_dense = false;
+      cloud_msg.is_bigendian = false;
+
+      // Define point fields: x, y, z (float32)
+      cloud_msg.fields.resize(3);
+      cloud_msg.fields[0].name = "x";
+      cloud_msg.fields[0].offset = 0;
+      cloud_msg.fields[0].datatype = sensor_msgs::msg::PointField::FLOAT32;
+      cloud_msg.fields[0].count = 1;
+
+      cloud_msg.fields[1].name = "y";
+      cloud_msg.fields[1].offset = sizeof(float);
+      cloud_msg.fields[1].datatype = sensor_msgs::msg::PointField::FLOAT32;
+      cloud_msg.fields[1].count = 1;
+
+      cloud_msg.fields[2].name = "z";
+      cloud_msg.fields[2].offset = 2 * sizeof(float);
+      cloud_msg.fields[2].datatype = sensor_msgs::msg::PointField::FLOAT32;
+      cloud_msg.fields[2].count = 1;
+
+      cloud_msg.point_step = 3 * sizeof(float);
+      cloud_msg.row_step = cloud_msg.point_step * cloud_msg.width;
+      cloud_msg.data.resize(cloud_msg.row_step * cloud_msg.height);
+
+      for (size_t i = 0; i < map.size(); ++i) {
+        float px = map[i].x();
+        float py = map[i].y();
+        float pz = map[i].z();
+        uint8_t* dst = &cloud_msg.data[i * cloud_msg.point_step];
+        std::memcpy(dst + 0, &px, sizeof(float));
+        std::memcpy(dst + sizeof(float), &py, sizeof(float));
+        std::memcpy(dst + 2 * sizeof(float), &pz, sizeof(float));
+      }
+
+      map_pub_->publish(cloud_msg);
     }
   }
 };

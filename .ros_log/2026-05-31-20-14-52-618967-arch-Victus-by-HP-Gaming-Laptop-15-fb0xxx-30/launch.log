@@ -1,0 +1,14 @@
+1780238692.6199691 [INFO] [launch]: All log files can be found below /home/arch/Pseudo RGB-D SLAM ROS Package/.ros_log/2026-05-31-20-14-52-618967-arch-Victus-by-HP-Gaming-Laptop-15-fb0xxx-30
+1780238692.6200905 [INFO] [launch]: Default logging verbosity is set to INFO
+1780238692.6765234 [INFO] [camera_driver_node-1]: process started with pid [31]
+1780238692.6769986 [INFO] [slam_node-2]: process started with pid [33]
+1780238692.6783967 [INFO] [imu_node-3]: process started with pid [35]
+1780238692.6795487 [INFO] [rviz2-4]: process started with pid [37]
+1780238692.7969856 [ERROR] [rviz2-4]: process has died [pid 37, exit code -6, cmd '/opt/ros/humble/lib/rviz2/rviz2 -d /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/rviz_slam.rviz --ros-args -r __node:=rviz2 --params-file /tmp/launch_params_hk1u3182'].
+1780238692.7973251 [INFO] [launch]: process[rviz2-4] was required: shutting down launched system
+1780238692.7988307 [INFO] [imu_node-3]: sending signal 'SIGINT' to process[imu_node-3]
+1780238692.7993355 [INFO] [slam_node-2]: sending signal 'SIGINT' to process[slam_node-2]
+1780238692.7997699 [INFO] [camera_driver_node-1]: sending signal 'SIGINT' to process[camera_driver_node-1]
+1780238692.9052052 [INFO] [imu_node-3]: process has finished cleanly [pid 35]
+1780238692.9680684 [INFO] [slam_node-2]: process has finished cleanly [pid 33]
+1780238692.9687552 [ERROR] [camera_driver_node-1]: process has died [pid 31, exit code -6, cmd '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/camera_driver_node --ros-args -r __node:=camera_driver --params-file /tmp/launch_params_xqvjnqxg --params-file /tmp/launch_params__pxcgjsd --params-file /tmp/launch_params_hoyoevf7 --params-file /tmp/launch_params_vtloqjfg'].

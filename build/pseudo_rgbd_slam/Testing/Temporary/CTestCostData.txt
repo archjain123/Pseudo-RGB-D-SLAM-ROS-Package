@@ -1,0 +1,3 @@
+test_sync 1 0.0617829
+test_imu_fusion 1 0.0567738
+---

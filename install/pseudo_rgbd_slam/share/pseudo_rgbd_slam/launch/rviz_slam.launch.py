@@ -12,8 +12,9 @@ Usage:
 
 import os
 from launch import LaunchDescription
-from launch.actions import Shutdown, DeclareLaunchArgument
+from launch.actions import DeclareLaunchArgument
 from launch.substitutions import LaunchConfiguration
+from launch.conditions import IfCondition
 from launch_ros.actions import Node
 from ament_index_python.packages import get_package_share_directory
 
@@ -30,6 +31,12 @@ def generate_launch_description():
         default_value='false',
         description='Use simulation time (for Gazebo/dataset playback)'
     )
+
+    enable_rviz_arg = DeclareLaunchArgument(
+        'enable_rviz',
+        default_value='true',
+        description='Launch RViz2 visualization'
+    )
     
     # Rviz2 node
     rviz2 = Node(
@@ -38,13 +45,12 @@ def generate_launch_description():
         name='rviz2',
         arguments=['-d', rviz_config],
         parameters=[{'use_sim_time': LaunchConfiguration('use_sim_time')}],
-        output='screen'
+        output='screen',
+        condition=IfCondition(LaunchConfiguration('enable_rviz'))
     )
-    
-    # On close, shutdown everything
-    rviz2.on_shutdown(Shutdown(reason='Rviz2 closed'))
     
     return LaunchDescription([
         use_sim_time_arg,
+        enable_rviz_arg,
         rviz2,
     ])

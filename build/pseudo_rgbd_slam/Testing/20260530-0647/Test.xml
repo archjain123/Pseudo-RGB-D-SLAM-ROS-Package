@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20260530-0647-Experimental"
+	Name="arch-Victus-by-HP-Gaming-Laptop-15-fb0xxx"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="11.4.0"
+	OSName="Linux"
+	Hostname="arch-Victus-by-HP-Gaming-Laptop-15-fb0xxx"
+	OSRelease="6.8.0-117-generic"
+	OSVersion="#117~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu May  7 22:17:46 UTC "
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="25"
+	ModelID="80"
+	ProcessorCacheSize="512"
+	NumberOfLogicalCPU="12"
+	NumberOfPhysicalCPU="6"
+	TotalVirtualMemory="2047"
+	TotalPhysicalMemory="23358"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="3888.57"
+	>
+	<Testing>
+		<StartDateTime>May 30 12:17 IST</StartDateTime>
+		<StartTestTime>1780123676</StartTestTime>
+		<TestList>
+			<Test>./test_sync</Test>
+			<Test>./test_imu_fusion</Test>
+		</TestList>
+		<Test Status="failed">
+			<Name>test_sync</Name>
+			<Path>.</Path>
+			<FullName>./test_sync</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml" "--package-name" "pseudo_rgbd_slam" "--output-file" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/ament_cmake_gtest/test_sync.txt" "--command" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_sync" "--gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="text/string" name="Exit Code">
+					<Value>Failed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Exit Value">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.083087</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml" "--package-name" "pseudo_rgbd_slam" "--output-file" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/ament_cmake_gtest/test_sync.txt" "--command" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_sync" "--gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>Traceback (most recent call last):
+  File "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py", line 19, in &lt;module&gt;
+    import ament_cmake_test
+ModuleNotFoundError: No module named 'ament_cmake_test'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>gtest</Label>
+			</Labels>
+		</Test>
+		<Test Status="failed">
+			<Name>test_imu_fusion</Name>
+			<Path>.</Path>
+			<FullName>./test_imu_fusion</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml" "--package-name" "pseudo_rgbd_slam" "--output-file" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/ament_cmake_gtest/test_imu_fusion.txt" "--command" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_imu_fusion" "--gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="text/string" name="Exit Code">
+					<Value>Failed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Exit Value">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0715366</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml" "--package-name" "pseudo_rgbd_slam" "--output-file" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/ament_cmake_gtest/test_imu_fusion.txt" "--command" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_imu_fusion" "--gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>Traceback (most recent call last):
+  File "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py", line 19, in &lt;module&gt;
+    import ament_cmake_test
+ModuleNotFoundError: No module named 'ament_cmake_test'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>gtest</Label>
+			</Labels>
+		</Test>
+		<EndDateTime>May 30 12:17 IST</EndDateTime>
+		<EndTestTime>1780123676</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

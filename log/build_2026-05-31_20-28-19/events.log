@@ -1,0 +1,282 @@
+[0.000000] (-) TimerEvent: {}
+[0.000211] (pseudo_rgbd_slam) JobQueued: {'identifier': 'pseudo_rgbd_slam', 'dependencies': OrderedDict()}
+[0.000341] (pseudo_rgbd_slam) JobStarted: {'identifier': 'pseudo_rgbd_slam'}
+[0.007440] (pseudo_rgbd_slam) JobProgress: {'identifier': 'pseudo_rgbd_slam', 'progress': 'cmake'}
+[0.008166] (pseudo_rgbd_slam) JobProgress: {'identifier': 'pseudo_rgbd_slam', 'progress': 'build'}
+[0.008816] (pseudo_rgbd_slam) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam', '--', '-j12', '-l12'], 'cwd': '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/arch'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_IN:en'), ('USER', 'arch'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-gb","osLocale":"en-in","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-gb","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/arch'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-2fafacbe-1.11-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('COPILOT_OTEL_FILE_EXPORTER_PATH', '/dev/null'), ('MANAGERPID', '17286'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '17488'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '29671'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arch'), ('OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT', 'true'), ('JOURNAL_STREAM', '8:111812'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'arch'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/arch/.local/bin:/home/arch/.local/bin:/home/arch/.codex/tmp/arg0/codex-arg0E3ivBm:/home/arch/.local/bin:/home/arch/.local/bin:/home/arch/UNIVERSE/bin:/home/arch/.local/bin:/home/arch/.codex/tmp/arg0/codex-arg00uo1T3:/home/arch/.npm-global/lib/node_modules/@openai/codex/vendor/x86_64-unknown-linux-musl/path:/home/arch/.npm-global/bin:/snap/ghostty/current/bin:/snap/ghostty/current/usr/bin:/home/arch/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/snap/ghostty/436/bin:/home/arch/.local/bin:/home/arch/.vscode/extensions/openai.chatgpt-26.527.31454-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/arch-Victus-by-HP-Gaming-Laptop-15-fb0xxx:@/tmp/.ICE-unix/17460,unix/arch-Victus-by-HP-Gaming-Laptop-15-fb0xxx:/tmp/.ICE-unix/17460'), ('INVOCATION_ID', '59d8f9ad4231440183f3ae52f39e0a31'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'C.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.QXY4P3'), ('COPILOT_OTEL_ENABLED', 'true'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e7e7d-e785-78b2-8762-55c9cce3975c'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/arch/.config/Code/CachedData/cfbea10c5ffb233ea9177d34726e6056e89913dc'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VSCODE_PID', '29671'), ('COPILOT_OTEL_EXPORTER_TYPE', 'file'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.079357] (pseudo_rgbd_slam) StdoutLine: {'line': b'[  2%] Built target pseudo_rgbd_slam__cpp\n'}
+[0.079589] (pseudo_rgbd_slam) StdoutLine: {'line': b'[  5%] Built target pseudo_rgbd_slam__rosidl_generator_c\n'}
+[0.079697] (pseudo_rgbd_slam) StdoutLine: {'line': b'[  8%] Built target gtest_main\n'}
+[0.079782] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 11%] Built target gtest\n'}
+[0.080742] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 13%] Built target pseudo_rgbd_slam__rs\n'}
+[0.084347] (pseudo_rgbd_slam) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target camera_driver_node\n'}
+[0.092913] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_copy_pseudo_rgbd_slam\n'}
+[0.093170] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 22%] Built target benchmark_laptop\n'}
+[0.099665] (-) TimerEvent: {}
+[0.106510] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 23%] Building CXX object CMakeFiles/camera_driver_node.dir/src/camera_driver_node.cpp.o\n'}
+[0.118909] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 36%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c\n'}
+[0.119136] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 36%] Built target pseudo_rgbd_slam__rosidl_typesupport_cpp\n'}
+[0.119253] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 36%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_c\n'}
+[0.119353] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 41%] Built target pseudo_rgbd_slam__rosidl_typesupport_c\n'}
+[0.120230] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 45%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_cpp\n'}
+[0.126103] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 55%] Built target test_sync\n'}
+[0.126290] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 63%] Built target test_imu_fusion\n'}
+[0.126603] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 67%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp\n'}
+[0.151871] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 67%] Built target pseudo_rgbd_slam\n'}
+[0.177005] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 69%] Built target pseudo_rgbd_slam__py\n'}
+[0.186156] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 77%] Built target slam_node\n'}
+[0.189614] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 86%] Built target imu_node\n'}
+[0.199742] (-) TimerEvent: {}
+[0.200594] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 89%] Built target pseudo_rgbd_slam__rosidl_generator_py\n'}
+[0.224571] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 95%] Built target pseudo_rgbd_slam__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.224764] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 95%] Built target pseudo_rgbd_slam__rosidl_typesupport_introspection_c__pyext\n'}
+[0.225917] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 98%] Built target pseudo_rgbd_slam__rosidl_typesupport_c__pyext\n'}
+[0.299828] (-) TimerEvent: {}
+[0.335735] (pseudo_rgbd_slam) StdoutLine: {'line': b'running egg_info\n'}
+[0.336471] (pseudo_rgbd_slam) StdoutLine: {'line': b'writing pseudo_rgbd_slam.egg-info/PKG-INFO\n'}
+[0.336655] (pseudo_rgbd_slam) StdoutLine: {'line': b'writing dependency_links to pseudo_rgbd_slam.egg-info/dependency_links.txt\n'}
+[0.336828] (pseudo_rgbd_slam) StdoutLine: {'line': b'writing top-level names to pseudo_rgbd_slam.egg-info/top_level.txt\n'}
+[0.338783] (pseudo_rgbd_slam) StdoutLine: {'line': b"reading manifest file 'pseudo_rgbd_slam.egg-info/SOURCES.txt'\n"}
+[0.339253] (pseudo_rgbd_slam) StdoutLine: {'line': b"writing manifest file 'pseudo_rgbd_slam.egg-info/SOURCES.txt'\n"}
+[0.371993] (pseudo_rgbd_slam) StdoutLine: {'line': b'[ 98%] Built target ament_cmake_python_build_pseudo_rgbd_slam_egg\n'}
+[0.399927] (-) TimerEvent: {}
+[0.500125] (-) TimerEvent: {}
+[0.600332] (-) TimerEvent: {}
+[0.700536] (-) TimerEvent: {}
+[0.800745] (-) TimerEvent: {}
+[0.900916] (-) TimerEvent: {}
+[1.001105] (-) TimerEvent: {}
+[1.101293] (-) TimerEvent: {}
+[1.201477] (-) TimerEvent: {}
+[1.301674] (-) TimerEvent: {}
+[1.401887] (-) TimerEvent: {}
+[1.502075] (-) TimerEvent: {}
+[1.602268] (-) TimerEvent: {}
+[1.702462] (-) TimerEvent: {}
+[1.802650] (-) TimerEvent: {}
+[1.902841] (-) TimerEvent: {}
+[2.003039] (-) TimerEvent: {}
+[2.103213] (-) TimerEvent: {}
+[2.203394] (-) TimerEvent: {}
+[2.303591] (-) TimerEvent: {}
+[2.403771] (-) TimerEvent: {}
+[2.503914] (-) TimerEvent: {}
+[2.604099] (-) TimerEvent: {}
+[2.704285] (-) TimerEvent: {}
+[2.804484] (-) TimerEvent: {}
+[2.904671] (-) TimerEvent: {}
+[3.004849] (-) TimerEvent: {}
+[3.105053] (-) TimerEvent: {}
+[3.205245] (-) TimerEvent: {}
+[3.305433] (-) TimerEvent: {}
+[3.405632] (-) TimerEvent: {}
+[3.505816] (-) TimerEvent: {}
+[3.606004] (-) TimerEvent: {}
+[3.706183] (-) TimerEvent: {}
+[3.806358] (-) TimerEvent: {}
+[3.906534] (-) TimerEvent: {}
+[4.006719] (-) TimerEvent: {}
+[4.106915] (-) TimerEvent: {}
+[4.207102] (-) TimerEvent: {}
+[4.307297] (-) TimerEvent: {}
+[4.407492] (-) TimerEvent: {}
+[4.507679] (-) TimerEvent: {}
+[4.607866] (-) TimerEvent: {}
+[4.708048] (-) TimerEvent: {}
+[4.808280] (-) TimerEvent: {}
+[4.908481] (-) TimerEvent: {}
+[5.008673] (-) TimerEvent: {}
+[5.108863] (-) TimerEvent: {}
+[5.209039] (-) TimerEvent: {}
+[5.309210] (-) TimerEvent: {}
+[5.409383] (-) TimerEvent: {}
+[5.509560] (-) TimerEvent: {}
+[5.609741] (-) TimerEvent: {}
+[5.709917] (-) TimerEvent: {}
+[5.810104] (-) TimerEvent: {}
+[5.910293] (-) TimerEvent: {}
+[6.010479] (-) TimerEvent: {}
+[6.110659] (-) TimerEvent: {}
+[6.210835] (-) TimerEvent: {}
+[6.311026] (-) TimerEvent: {}
+[6.411200] (-) TimerEvent: {}
+[6.476424] (pseudo_rgbd_slam) StdoutLine: {'line': b'[100%] Linking CXX executable camera_driver_node\n'}
+[6.511299] (-) TimerEvent: {}
+[6.611482] (-) TimerEvent: {}
+[6.711663] (-) TimerEvent: {}
+[6.811847] (-) TimerEvent: {}
+[6.889500] (pseudo_rgbd_slam) StdoutLine: {'line': b'[100%] Built target camera_driver_node\n'}
+[6.904626] (pseudo_rgbd_slam) CommandEnded: {'returncode': 0}
+[6.905410] (pseudo_rgbd_slam) JobProgress: {'identifier': 'pseudo_rgbd_slam', 'progress': 'install'}
+[6.911942] (-) TimerEvent: {}
+[6.914913] (pseudo_rgbd_slam) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam'], 'cwd': '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/arch'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_IN:en'), ('USER', 'arch'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-gb","osLocale":"en-in","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-gb","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/arch'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-2fafacbe-1.11-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('COPILOT_OTEL_FILE_EXPORTER_PATH', '/dev/null'), ('MANAGERPID', '17286'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '17488'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '29671'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arch'), ('OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT', 'true'), ('JOURNAL_STREAM', '8:111812'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'arch'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/arch/.local/bin:/home/arch/.local/bin:/home/arch/.codex/tmp/arg0/codex-arg0E3ivBm:/home/arch/.local/bin:/home/arch/.local/bin:/home/arch/UNIVERSE/bin:/home/arch/.local/bin:/home/arch/.codex/tmp/arg0/codex-arg00uo1T3:/home/arch/.npm-global/lib/node_modules/@openai/codex/vendor/x86_64-unknown-linux-musl/path:/home/arch/.npm-global/bin:/snap/ghostty/current/bin:/snap/ghostty/current/usr/bin:/home/arch/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/snap/ghostty/436/bin:/home/arch/.local/bin:/home/arch/.vscode/extensions/openai.chatgpt-26.527.31454-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/arch-Victus-by-HP-Gaming-Laptop-15-fb0xxx:@/tmp/.ICE-unix/17460,unix/arch-Victus-by-HP-Gaming-Laptop-15-fb0xxx:/tmp/.ICE-unix/17460'), ('INVOCATION_ID', '59d8f9ad4231440183f3ae52f39e0a31'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'C.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.QXY4P3'), ('COPILOT_OTEL_ENABLED', 'true'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e7e7d-e785-78b2-8762-55c9cce3975c'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/arch/.config/Code/CachedData/cfbea10c5ffb233ea9177d34726e6056e89913dc'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VSCODE_PID', '29671'), ('COPILOT_OTEL_EXPORTER_TYPE', 'file'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.924267] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.924752] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/rosidl_interfaces/pseudo_rgbd_slam\n'}
+[6.924890] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam\n'}
+[6.924961] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg\n'}
+[6.925011] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/odometry_with_quality.h\n'}
+[6.925085] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail\n'}
+[6.925140] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__functions.h\n'}
+[6.925254] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.h\n'}
+[6.925313] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__struct.h\n'}
+[6.925370] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__functions.c\n'}
+[6.925557] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_generator_c__visibility_control.h\n'}
+[6.925608] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/library_path.sh\n'}
+[6.925654] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/library_path.dsv\n'}
+[6.925700] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_generator_c.so\n'}
+[6.925842] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam\n'}
+[6.925941] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg\n'}
+[6.926523] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[6.926597] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail\n'}
+[6.926651] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_fastrtps_c.h\n'}
+[6.926771] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_c.so\n'}
+[6.926823] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam\n'}
+[6.927096] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg\n'}
+[6.927162] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/odometry_with_quality.hpp\n'}
+[6.927212] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[6.927329] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail\n'}
+[6.927385] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__builder.hpp\n'}
+[6.927432] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.hpp\n'}
+[6.927478] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__traits.hpp\n'}
+[6.927527] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__struct.hpp\n'}
+[6.927652] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam\n'}
+[6.927760] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg\n'}
+[6.927981] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[6.928033] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail\n'}
+[6.928134] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.928191] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/dds_fastrtps\n'}
+[6.928243] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_fastrtps_cpp.so\n'}
+[6.928288] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam\n'}
+[6.928333] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg\n'}
+[6.928376] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[6.928489] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail\n'}
+[6.928540] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.c\n'}
+[6.928593] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_introspection_c.h\n'}
+[6.928802] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_introspection_c.so\n'}
+[6.928851] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_c.so\n'}
+[6.928990] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam\n'}
+[6.929043] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg\n'}
+[6.929154] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail\n'}
+[6.929206] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__type_support.cpp\n'}
+[6.929323] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/include/pseudo_rgbd_slam/pseudo_rgbd_slam/msg/detail/odometry_with_quality__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.929374] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_introspection_cpp.so\n'}
+[6.929828] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_typesupport_cpp.so\n'}
+[6.929896] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/pythonpath.sh\n'}
+[6.929948] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/pythonpath.dsv\n'}
+[6.929995] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info\n'}
+[6.930041] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[6.930126] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[6.930194] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[6.930246] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[6.930293] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam\n'}
+[6.930339] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[6.930389] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_c.c\n'}
+[6.930435] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg\n'}
+[6.930480] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/_odometry_with_quality.py\n'}
+[6.930524] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/_odometry_with_quality_s.c\n'}
+[6.930572] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg/__init__.py\n'}
+[6.930615] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.930662] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/_pseudo_rgbd_slam_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[6.930706] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/libpseudo_rgbd_slam__rosidl_generator_py.so\n'}
+[6.930750] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.930803] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/__init__.py\n'}
+[6.930849] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.957737] (pseudo_rgbd_slam) StdoutLine: {'line': b"Listing '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam'...\n"}
+[6.957960] (pseudo_rgbd_slam) StdoutLine: {'line': b"Listing '/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/msg'...\n"}
+[6.962123] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.962609] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.963068] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/local/lib/python3.10/dist-packages/pseudo_rgbd_slam/pseudo_rgbd_slam_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.963548] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/libpseudo_rgbd_slam__rosidl_generator_py.so\n'}
+[6.963935] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/rust_packages/pseudo_rgbd_slam\n'}
+[6.964343] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust\n'}
+[6.964399] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src\n'}
+[6.964446] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg\n'}
+[6.964498] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg/rmw.rs\n'}
+[6.964626] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/lib.rs\n'}
+[6.964682] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/src/msg.rs\n'}
+[6.964730] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/build.rs\n'}
+[6.964830] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/rust/Cargo.toml\n'}
+[6.964907] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/msg/OdometryWithQuality.idl\n'}
+[6.964964] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/msg/OdometryWithQuality.msg\n'}
+[6.965013] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/slam_node\n'}
+[6.965170] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/camera_driver_node\n'}
+[6.966331] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Set runtime path of "/home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/camera_driver_node" to ""\n'}
+[6.966534] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/imu_node\n'}
+[6.966734] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch\n'}
+[6.967231] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_gazebo.launch.py\n'}
+[6.967290] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_with_rviz.launch.py\n'}
+[6.967902] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/calibrate_camera.launch.py\n'}
+[6.967962] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam.launch.py\n'}
+[6.968010] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/dataset_player.launch.py\n'}
+[6.968056] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/slam_dataset.launch.py\n'}
+[6.968116] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__\n'}
+[6.968231] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__/slam.launch.cpython-310.pyc\n'}
+[6.968283] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__/dataset_player.launch.cpython-310.pyc\n'}
+[6.968331] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__/slam_gazebo.launch.cpython-310.pyc\n'}
+[6.968790] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/__pycache__/slam_with_rviz.launch.cpython-310.pyc\n'}
+[6.968927] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/launch/rviz_slam.launch.py\n'}
+[6.968988] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config\n'}
+[6.969206] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/gazebo_camera.yaml\n'}
+[6.969363] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/imu_params.yaml\n'}
+[6.969501] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/rviz_slam.rviz\n'}
+[6.969555] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/camera.yaml\n'}
+[6.969606] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/config/slam_params.yaml\n'}
+[6.969760] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts\n'}
+[6.969850] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/calibrate_camera.py\n'}
+[6.969958] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/generate_calibration_pattern.py\n'}
+[6.970083] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/dataset_player.py\n'}
+[6.970202] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/evaluate_trajectory.py\n'}
+[6.970348] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/evaluate_ate.py\n'}
+[6.970522] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/install_orb_slam3.sh\n'}
+[6.970717] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/scripts/benchmark_suite.py\n'}
+[6.970767] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models\n'}
+[6.970813] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/gazebo_world.sdf\n'}
+[6.970863] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/checkerboard_9x7.png\n'}
+[6.970918] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/slam_world.sdf\n'}
+[6.970964] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/drone_with_sensors.urdf\n'}
+[6.971008] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/gazebo_models/drone_camera_frame.urdf\n'}
+[6.971053] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake\n'}
+[6.971103] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/FindORB_SLAM3.cmake\n'}
+[6.971149] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/lib/pseudo_rgbd_slam/benchmark_laptop\n'}
+[6.971193] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/package_run_dependencies/pseudo_rgbd_slam\n'}
+[6.971238] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/parent_prefix_path/pseudo_rgbd_slam\n'}
+[6.971290] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/ament_prefix_path.sh\n'}
+[6.971336] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/ament_prefix_path.dsv\n'}
+[6.971380] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/path.sh\n'}
+[6.971425] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/environment/path.dsv\n'}
+[6.971470] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.bash\n'}
+[6.971515] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.sh\n'}
+[6.971561] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.zsh\n'}
+[6.971605] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/local_setup.dsv\n'}
+[6.971653] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Installing: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/package.dsv\n'}
+[6.971732] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/ament_index/resource_index/packages/pseudo_rgbd_slam\n'}
+[6.971818] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cExport.cmake\n'}
+[6.971881] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cExport-noconfig.cmake\n'}
+[6.971936] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[6.971987] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[6.972034] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_cppExport.cmake\n'}
+[6.972098] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[6.972160] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[6.972206] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cExport.cmake\n'}
+[6.972271] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[6.972329] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cExport.cmake\n'}
+[6.972374] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[6.972419] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[6.972463] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[6.972506] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cppExport.cmake\n'}
+[6.972556] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slam__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[6.973088] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_pyExport.cmake\n'}
+[6.973420] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/export_pseudo_rgbd_slam__rosidl_generator_pyExport-noconfig.cmake\n'}
+[6.973570] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake-extras.cmake\n'}
+[6.973696] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[6.973879] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[6.974001] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[6.974264] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[6.974393] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[6.974511] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[6.974575] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slamConfig.cmake\n'}
+[6.974713] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/cmake/pseudo_rgbd_slamConfig-version.cmake\n'}
+[6.974825] (pseudo_rgbd_slam) StdoutLine: {'line': b'-- Up-to-date: /home/arch/Pseudo RGB-D SLAM ROS Package/install/pseudo_rgbd_slam/share/pseudo_rgbd_slam/package.xml\n'}
+[6.974987] (pseudo_rgbd_slam) CommandEnded: {'returncode': 0}
+[6.993655] (pseudo_rgbd_slam) JobEnded: {'identifier': 'pseudo_rgbd_slam', 'rc': 0}
+[6.994154] (-) EventReactorShutdown: {}

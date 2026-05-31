@@ -4,6 +4,7 @@ Launch SLAM node with Gazebo simulator.
 Usage:
   ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py
   ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py use_sim_time:=true
+  ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py use_ignition:=true gui:=true use_sim_time:=true
 """
 
 import os
@@ -16,8 +17,9 @@ from launch.actions import (
     RegisterEventHandler
 )
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
+from launch.substitutions import LaunchConfiguration, PathJoinSubstitution, PythonExpression
 from launch_ros.substitutions import FindPackageShare
+from launch.conditions import IfCondition
 from launch.event_handlers import OnProcessExit
 from ament_index_python.packages import get_package_share_directory
 
@@ -42,6 +44,11 @@ def generate_launch_description():
             description='Launch Gazebo GUI'
         ),
         DeclareLaunchArgument(
+            'use_ignition',
+            default_value='false',
+            description='Use Ignition Gazebo (gz sim) instead of classic Gazebo'
+        ),
+        DeclareLaunchArgument(
             'verbose',
             default_value='false',
             description='Gazebo verbose output'
@@ -53,26 +60,40 @@ def generate_launch_description():
             description='Gazebo world file'
         ),
         
-        # Start Gazebo server (gzserver)
+        # Start Ignition Gazebo server (gz sim) if requested
         ExecuteProcess(
-            cmd=['gzserver', '--verbose', LaunchConfiguration('world_file')],
-            output='screen'
+            cmd=['gz', 'sim', '-r', LaunchConfiguration('world_file')],
+            output='screen',
+            condition=IfCondition(PythonExpression(['"', LaunchConfiguration('use_ignition'), '" == "true" and "', LaunchConfiguration('gui'), '" == "true"']))
+        ),
+        ExecuteProcess(
+            cmd=['gz', 'sim', '-s', LaunchConfiguration('world_file')],
+            output='screen',
+            condition=IfCondition(PythonExpression(['"', LaunchConfiguration('use_ignition'), '" == "true" and "', LaunchConfiguration('gui'), '" == "false"']))
         ),
         
-        # Start Gazebo client (gzclient) if GUI is enabled
+        # Start classic Gazebo server (gzserver)
+        ExecuteProcess(
+            cmd=['gzserver', '--verbose', LaunchConfiguration('world_file')],
+            output='screen',
+            condition=IfCondition(PythonExpression(['"', LaunchConfiguration('use_ignition'), '" == "false"']))
+        ),
+        
+        # Start Gazebo client (gzclient) if GUI is enabled and classic Gazebo is used
         ExecuteProcess(
             cmd=['gzclient'],
             output='screen',
-            condition=LaunchConfiguration('gui')
+            condition=IfCondition(PythonExpression(['"', LaunchConfiguration('use_ignition'), '" == "false" and "', LaunchConfiguration('gui'), '" == "true"']))
         ),
         
-        # Spawn drone model (with delay to ensure Gazebo is ready)
+        # Spawn drone model (classic Gazebo only)
         ExecuteProcess(
             cmd=['bash', '-c', f'sleep 2 && ros2 run gazebo_ros spawn_entity.py '
                  f'-entity drone '
                  f'-file {os.path.join(gazebo_models_dir, "drone_with_sensors.urdf")} '
                  f'-x 0 -y 0 -z 0.5'],
-            output='screen'
+            output='screen',
+            condition=IfCondition(PythonExpression(['"', LaunchConfiguration('use_ignition'), '" == "false"']))
         ),
         
         # SLAM node

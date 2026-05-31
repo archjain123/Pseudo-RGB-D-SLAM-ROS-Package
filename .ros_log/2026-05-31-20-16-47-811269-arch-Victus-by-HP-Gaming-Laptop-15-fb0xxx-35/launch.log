@@ -1,0 +1,4 @@
+1780238807.8121753 [INFO] [launch]: All log files can be found below /home/arch/Pseudo RGB-D SLAM ROS Package/.ros_log/2026-05-31-20-16-47-811269-arch-Victus-by-HP-Gaming-Laptop-15-fb0xxx-35
+1780238807.8123004 [INFO] [launch]: Default logging verbosity is set to INFO
+1780238807.8944614 [INFO] [camera_driver_node-1]: process started with pid [36]
+1780238807.8952205 [INFO] [slam_node-2]: process started with pid [38]

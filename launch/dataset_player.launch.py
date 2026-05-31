@@ -9,7 +9,6 @@ Usage:
 
 from pathlib import Path
 from launch import LaunchDescription
-from launch.actions import Node
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 

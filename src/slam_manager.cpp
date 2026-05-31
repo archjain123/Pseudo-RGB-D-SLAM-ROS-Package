@@ -37,11 +37,12 @@ SLAMManager::State::TrackingState SLAMManager::ProcessFrame(const cv::Mat& image
   cv::Mat descriptors;
   orb_detector_->detectAndCompute(image, cv::Mat(), keypoints, descriptors);
 
+  std::vector<cv::DMatch> matches;
+
   // Track features from last frame
   if (!last_descriptors_.empty() && !descriptors.empty()) {
     cv::BFMatcher matcher(cv::NORM_HAMMING, true);
-    std::vector<cv::DMatch> matches;
-    
+
     try {
       matcher.match(last_descriptors_, descriptors, matches);
     } catch (const std::exception& e) {
@@ -67,6 +68,12 @@ SLAMManager::State::TrackingState SLAMManager::ProcessFrame(const cv::Mat& image
     if (current_state_.tracking_state == SLAMManager::State::NOT_INITIALIZED) {
       current_state_.tracking_state = SLAMManager::State::INITIALIZING;
     }
+  }
+
+  if (current_state_.tracking_state == SLAMManager::State::TRACKING) {
+    UpdatePoseFromMatches(matches, keypoints, timestamp);
+  } else {
+    current_state_.velocity = Eigen::Vector3f::Zero();
   }
 
   // Store frame for next iteration
@@ -114,6 +121,60 @@ void SLAMManager::TrackFrame(const cv::Mat& image) {
 void SLAMManager::UpdatePose() {
   // Placeholder: update pose based on tracked features
   // In real implementation, use ORB-SLAM3's bundle adjustment
+}
+
+void SLAMManager::UpdatePoseFromMatches(const std::vector<cv::DMatch>& matches,
+                                        const std::vector<cv::KeyPoint>& keypoints,
+                                        double timestamp) {
+  if (matches.empty() || last_keypoints_.empty()) {
+    current_state_.velocity = Eigen::Vector3f::Zero();
+    return;
+  }
+
+  float sum_dx = 0.0f;
+  float sum_dy = 0.0f;
+  int valid_matches = 0;
+
+  for (const auto& match : matches) {
+    if (match.queryIdx < 0 || match.trainIdx < 0 ||
+        match.queryIdx >= static_cast<int>(last_keypoints_.size()) ||
+        match.trainIdx >= static_cast<int>(keypoints.size())) {
+      continue;
+    }
+
+    const auto& prev_pt = last_keypoints_[match.queryIdx].pt;
+    const auto& curr_pt = keypoints[match.trainIdx].pt;
+    sum_dx += (curr_pt.x - prev_pt.x);
+    sum_dy += (curr_pt.y - prev_pt.y);
+    valid_matches++;
+  }
+
+  if (valid_matches == 0) {
+    current_state_.velocity = Eigen::Vector3f::Zero();
+    return;
+  }
+
+  const float mean_dx = sum_dx / static_cast<float>(valid_matches);
+  const float mean_dy = sum_dy / static_cast<float>(valid_matches);
+
+  // Very lightweight placeholder motion model for visualization.
+  const float scale = 0.0025f;
+  Eigen::Vector3f delta(-mean_dx * scale, -mean_dy * scale, 0.0f);
+
+  float dt = 0.0f;
+  if (current_state_.timestamp > 0.0 && timestamp > current_state_.timestamp) {
+    dt = static_cast<float>(timestamp - current_state_.timestamp);
+  }
+
+  current_state_.position += delta;
+  if (dt > 1e-4f) {
+    current_state_.velocity = delta / dt;
+  } else {
+    current_state_.velocity = Eigen::Vector3f::Zero();
+  }
+
+  current_state_.covariance = Eigen::Matrix<float, 6, 6>::Identity() *
+                              std::max(0.01f, 0.2f - current_state_.tracking_quality * 0.15f);
 }
 
 void SLAMManager::MaybeCreateKeyframe() {

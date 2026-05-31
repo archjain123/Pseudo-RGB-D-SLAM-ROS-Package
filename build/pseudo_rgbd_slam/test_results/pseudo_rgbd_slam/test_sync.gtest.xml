@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="3" failures="0" disabled="0" errors="0" time="0" timestamp="2026-05-30T12:20:03" name="AllTests">
+  <testsuite name="IMUSyncTest" tests="3" failures="0" disabled="0" errors="0" time="0" timestamp="2026-05-30T12:20:03">
+    <testcase name="TimeOffsetDetection" status="run" result="completed" time="0" timestamp="2026-05-30T12:20:03" classname="pseudo_rgbd_slam.IMUSyncTest" />
+    <testcase name="TimeSync_WellSynchronized" status="run" result="completed" time="0" timestamp="2026-05-30T12:20:03" classname="pseudo_rgbd_slam.IMUSyncTest" />
+    <testcase name="TimeSync_OutOfSync" status="run" result="completed" time="0" timestamp="2026-05-30T12:20:03" classname="pseudo_rgbd_slam.IMUSyncTest" />
+  </testsuite>
+</testsuites>

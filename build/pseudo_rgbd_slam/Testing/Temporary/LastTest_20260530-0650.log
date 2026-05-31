@@ -1,0 +1,76 @@
+Start testing: May 30 12:20 IST
+----------------------------------------------------------
+1/2 Testing: test_sync
+1/2 Test: test_sync
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml" "--package-name" "pseudo_rgbd_slam" "--output-file" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/ament_cmake_gtest/test_sync.txt" "--command" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_sync" "--gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml"
+Directory: /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam
+"test_sync" start time: May 30 12:20 IST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam':
+ - /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_sync --gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from IMUSyncTest
+[ RUN      ] IMUSyncTest.TimeOffsetDetection
+[       OK ] IMUSyncTest.TimeOffsetDetection (0 ms)
+[ RUN      ] IMUSyncTest.TimeSync_WellSynchronized
+[       OK ] IMUSyncTest.TimeSync_WellSynchronized (0 ms)
+[ RUN      ] IMUSyncTest.TimeSync_OutOfSync
+[       OK ] IMUSyncTest.TimeSync_OutOfSync (0 ms)
+[----------] 3 tests from IMUSyncTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 3 tests.
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml'
+-- run_test.py: verify result file '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_sync.gtest.xml'
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"test_sync" end time: May 30 12:20 IST
+"test_sync" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: test_imu_fusion
+2/2 Test: test_imu_fusion
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml" "--package-name" "pseudo_rgbd_slam" "--output-file" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/ament_cmake_gtest/test_imu_fusion.txt" "--command" "/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_imu_fusion" "--gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml"
+Directory: /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam
+"test_imu_fusion" start time: May 30 12:20 IST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam':
+ - /home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_imu_fusion --gtest_output=xml:/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from IMUFusionTest
+[ RUN      ] IMUFusionTest.AddMeasurement
+[       OK ] IMUFusionTest.AddMeasurement (0 ms)
+[ RUN      ] IMUFusionTest.PreintegrationResult
+[       OK ] IMUFusionTest.PreintegrationResult (0 ms)
+[ RUN      ] IMUFusionTest.BiasEstimate
+[       OK ] IMUFusionTest.BiasEstimate (0 ms)
+[ RUN      ] IMUFusionTest.Reset
+[       OK ] IMUFusionTest.Reset (0 ms)
+[----------] 4 tests from IMUFusionTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 4 tests.
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml'
+-- run_test.py: verify result file '/home/arch/Pseudo RGB-D SLAM ROS Package/build/pseudo_rgbd_slam/test_results/pseudo_rgbd_slam/test_imu_fusion.gtest.xml'
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"test_imu_fusion" end time: May 30 12:20 IST
+"test_imu_fusion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 30 12:20 IST
+
+gtest =   0.12 sec*proc
+

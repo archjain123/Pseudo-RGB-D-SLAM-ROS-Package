@@ -1,268 +1,362 @@
 # Pseudo RGB-D SLAM ROS 2 Package
 
-Monocular visual SLAM with IMU fusion optimized for drone deployment on NVIDIA Jetson Orin Nano.
+Pseudo RGB-D SLAM is a ROS 2 Humble package for monocular visual SLAM with optional IMU fusion, dataset playback, Gazebo simulation, RViz visualization, and Jetson-oriented deployment workflows.
 
-## Overview
+## What This Repository Includes
 
-This package implements a lightweight SLAM system for autonomous drone navigation using:
-- **Visual odometry**: ORB-SLAM3 monocular tracking with adaptive thresholds
-- **IMU fusion**: Pre-integration for gyroscopic drift compensation  
-- **Real-time**: 20-30 FPS on laptop CPU; <12W power on Jetson Orin Nano
-- **ROS 2 Humble**: Modern framework with modular multi-threaded architecture
+- `slam_node` for core SLAM estimation and odometry publishing
+- `camera_driver_node` for webcam capture
+- `imu_node` for IMU-side processing
+- ORB-SLAM3 integration hooks with a fallback internal SLAM manager
+- Dataset playback utilities for TUM RGB-D and EuRoC data
+- Camera calibration scripts based on OpenCV checkerboards
+- Gazebo simulation assets for a drone-with-sensors setup
+- RViz configuration for trajectory, map, TF, and camera debugging
+- Unit tests and a benchmark helper script
 
-## Quick Start (Ubuntu 22.04 + ROS 2 Humble)
+## Repository Layout
 
-### 1. Install dependencies
-```bash
-sudo apt install ros-humble-cv-bridge ros-humble-camera-info-manager \
-  libeigen3-dev libopencv-dev
+```text
+.
+├── config/                Runtime parameters and RViz config
+├── gazebo_models/         Drone URDFs, worlds, and calibration pattern
+├── include/               Public C++ headers
+├── launch/                ROS 2 launch files
+├── msg/                   Custom ROS message definitions
+├── scripts/               Calibration, dataset, and benchmark utilities
+├── src/                   Node and SLAM implementation sources
+└── test/                  GTest and benchmark sources
 ```
 
-### 2. Create ROS 2 workspace
+## Requirements
+
+- Ubuntu 22.04
+- ROS 2 Humble
+- C++17 toolchain
+- OpenCV 4
+- Eigen3
+- `cv_bridge`, `image_transport`, `camera_info_manager`
+- Optional:
+  - ORB-SLAM3 for backend integration
+  - Gazebo or Ignition Gazebo for simulation
+  - RViz2 for visualization
+
+Install the common ROS and system dependencies:
+
+```bash
+sudo apt update
+sudo apt install -y \
+  ros-humble-cv-bridge \
+  ros-humble-image-transport \
+  ros-humble-camera-info-manager \
+  ros-humble-tf2-ros \
+  ros-humble-tf2-geometry-msgs \
+  ros-humble-rviz2 \
+  ros-humble-gazebo-ros \
+  libopencv-dev \
+  libeigen3-dev
+```
+
+## Build
+
 ```bash
 mkdir -p ~/slam_ws/src
 cd ~/slam_ws/src
-git clone https://github.com/your-repo/pseudo_rgbd_slam.git
+git clone <your-repo-url> pseudo_rgbd_slam
 cd ~/slam_ws
-```
-
-### 3. Build
-```bash
+source /opt/ros/humble/setup.bash
 colcon build --packages-select pseudo_rgbd_slam
 source install/setup.bash
 ```
 
-### 4. Run (webcam)
+Build with ORB-SLAM3 enabled if you already have it installed:
+
+```bash
+colcon build --packages-select pseudo_rgbd_slam \
+  --cmake-args -DUSE_ORB_SLAM3=ON -DORB_SLAM3_ROOT=/path/to/ORB_SLAM3
+```
+
+If ORB-SLAM3 is not found, the package falls back to the internal SLAM manager.
+
+## Main Launch Modes
+
+### Webcam
+
 ```bash
 ros2 launch pseudo_rgbd_slam slam.launch.py camera_index:=0
 ```
 
-### 5. Visualize (in another terminal)
+With RViz:
+
+```bash
+ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py source:=camera camera_index:=0
+```
+
+Enable IMU fusion when you have an IMU source available:
+
+```bash
+ros2 launch pseudo_rgbd_slam slam.launch.py camera_index:=0 use_imu:=true
+```
+
+### Gazebo Simulation
+
+Classic Gazebo:
+
+```bash
+ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py gui:=true use_sim_time:=true
+```
+
+Ignition Gazebo:
+
+```bash
+ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py use_ignition:=true gui:=true use_sim_time:=true
+```
+
+Combined with RViz:
+
+```bash
+ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py source:=gazebo gui:=true
+```
+
+Simulation assets include:
+
+- `gazebo_models/drone_with_sensors.urdf`
+- `gazebo_models/drone_camera_frame.urdf`
+- `gazebo_models/slam_world.sdf`
+- `gazebo_models/gazebo_world.sdf`
+
+### Dataset Playback
+
+Inspect a dataset:
+
+```bash
+python3 scripts/dataset_player.py --dataset tum --path /path/to/dataset --info
+```
+
+Play TUM RGB-D data:
+
+```bash
+python3 scripts/dataset_player.py --dataset tum --path /path/to/tum_dataset --rate 1.0
+```
+
+Play EuRoC data:
+
+```bash
+python3 scripts/dataset_player.py --dataset euroc --path /path/to/euroc_dataset --rate 1.0
+```
+
+Launch SLAM for dataset processing:
+
+```bash
+ros2 launch pseudo_rgbd_slam slam_dataset.launch.py dataset_type:=tum dataset_path:=/path/to/dataset
+```
+
+Launch RViz separately when needed:
+
+```bash
+ros2 launch pseudo_rgbd_slam rviz_slam.launch.py use_sim_time:=true
+```
+
+Dataset support summary:
+
+- TUM RGB-D:
+  - reads `rgb/` images and `associations.txt`
+  - publishes `/camera/image_raw` and `/camera/info`
+- EuRoC:
+  - reads `mav0/cam0/data/*.png` and `mav0/imu0/data.csv`
+  - publishes `/camera/image_raw`, `/camera/info`, and `/imu/data`
+
+## Camera Calibration
+
+Generate a checkerboard pattern:
+
+```bash
+python3 scripts/generate_calibration_pattern.py
+```
+
+Run live calibration:
+
+```bash
+python3 scripts/calibrate_camera.py --camera-index 0 --num-images 20 --output config/camera_calibration.yaml
+```
+
+Calibrate from saved images:
+
+```bash
+python3 scripts/calibrate_camera.py --image-dir ./calibration_images --output config/camera_calibration.yaml
+```
+
+Calibrate from a video file:
+
+```bash
+python3 scripts/calibrate_camera.py --video-file calibration_video.mp4 --output config/camera_calibration.yaml
+```
+
+Calibration workflow highlights:
+
+- default checkerboard size is `9 x 7` corners
+- default square size is `0.025` meters
+- output is a YAML file containing camera intrinsics and distortion values
+- lower reprojection error is better; values under roughly `1.0` are generally good
+
+## Visualization
+
+RViz config lives at `config/rviz_slam.rviz`.
+
+Launch RViz only:
+
 ```bash
 ros2 launch pseudo_rgbd_slam rviz_slam.launch.py
 ```
 
-## Architecture
+Useful topics to inspect:
 
-### Nodes
-- **slam_node**: Main SLAM orchestrator (publishes odometry + map)
-- **camera_driver_node**: Camera capture and synchronization  
-- **imu_node**: IMU sensor interface (placeholder for [development](#development))
+- `/camera/image_raw`
+- `/camera/info`
+- `/imu/data`
+- `/odometry/filtered`
+- `/slam/keyframe_map`
 
-### Topics
-| Topic | Type | Description |
-|-------|------|-------------|
-| `/camera/image_raw` | sensor_msgs/Image | Input grayscale frames |
-| `/camera/info` | sensor_msgs/CameraInfo | Camera intrinsics |
-| `/imu/data` | sensor_msgs/Imu | IMU measurements |
-| `/odometry/filtered` | nav_msgs/Odometry | Estimated pose + velocity |
-| `/slam/keyframe_map` | sensor_msgs/PointCloud2 | Sparse feature map |
+## Configuration
 
-### Configuration Files
-- **camera.yaml**: Camera calibration (fx, fy, cx, cy) + lens distortion
-- **imu_params.yaml**: IMU noise & bias calibration
-- **slam_params.yaml**: ORB-SLAM3 feature detector & tracking thresholds
-- **gazebo_camera.yaml**: Simulated camera noise model
+Main config files:
 
-## Development
+- `config/camera.yaml`
+- `config/imu_params.yaml`
+- `config/slam_params.yaml`
+- `config/gazebo_camera.yaml`
+- `config/rviz_slam.rviz`
 
-### Phases
+Important runtime parameters used by the launch files include:
 
-| Phase | Status | Description |
-|-------|--------|-------------|
-| 1 | ✅ DONE | ROS 2 package scaffold, headers, tests, launch files |
-| 2 | ✅ DONE | ORB-SLAM3 adapter pattern, CMake integration |
-| 3 | ✅ DONE | Build & unit tests on laptop (7/7 tests passing) |
-| 4 | ✅ DONE | Camera calibration workflow + interactive script |
-| 5 | ✅ DONE | Gazebo drone simulator with camera/IMU sensors |
-| 6 | ✅ DONE | TUM RGB-D & EuRoC dataset player with ROS 2 publishers |
-| 7 | ✅ DONE | Rviz2 visualization setup with 8 display plugins |
-| 8 | ✅ DONE | Testing & benchmarking pipeline (ATE/RPE evaluation) |
-| 9 | ✅ DONE | Complete Jetson deployment guide + System integration documentation |
+- camera intrinsics: `camera_fx`, `camera_fy`, `camera_cx`, `camera_cy`
+- image size: `image_width`, `image_height`
+- tracking budget: `max_features`
+- IMU toggle: `use_imu`
+- publish rate: `publish_rate_hz`
+- simulation clock: `use_sim_time`
 
-### Testing
+## Testing And Benchmarking
 
-Run unit tests:
+Build and run tests:
+
 ```bash
 colcon build --packages-select pseudo_rgbd_slam
 colcon test --packages-select pseudo_rgbd_slam
+colcon test-result --verbose
 ```
 
-Run benchmark on laptop:
+Available test and benchmark sources:
+
+- `test/test_sync.cpp`
+- `test/test_imu_fusion.cpp`
+- `test/benchmark_laptop.cpp`
+
+Run the compiled benchmark target:
+
 ```bash
 ros2 run pseudo_rgbd_slam benchmark_laptop
 ```
 
-### Camera Calibration
+Run the Python benchmark suite:
 
-**See [CAMERA_CALIBRATION.md](CAMERA_CALIBRATION.md) for comprehensive guide.**
-
-Quick calibration using interactive script:
 ```bash
-# Generate checkerboard pattern (if not already done)
-python3 scripts/generate_calibration_pattern.py
-
-# Run live camera calibration (20 images)
-python3 scripts/calibrate_camera.py --camera-index 0 --num-images 20 \
-  --output config/camera_calibration.yaml
+python3 scripts/benchmark_suite.py --mode laptop
+python3 scripts/benchmark_suite.py --mode laptop --dataset tum --path /path/to/dataset
+python3 scripts/benchmark_suite.py --mode jetson
 ```
 
-The script will:
-1. Display checkerboard detection in real-time
-2. Guide you to capture images from different angles
-3. Compute camera intrinsics (fx, fy, cx, cy, distortion coefficients)
-4. Generate `camera_calibration.yaml` with results
+Trajectory evaluation utilities:
 
-Alternatively, calibrate from pre-captured images or video:
 ```bash
-# Batch process image directory
-python3 scripts/calibrate_camera.py --image-dir ./calibration_images \
-  --output config/camera_calibration.yaml
-
-# Extract frames from video
-python3 scripts/calibrate_camera.py --video-file calibration_video.mp4 \
-  --output config/camera_calibration.yaml
+python3 scripts/evaluate_trajectory.py --help
+python3 scripts/evaluate_ate.py --help
 ```
 
-The SLAM node automatically loads `camera_calibration.yaml` at startup.
+Typical project targets mentioned across the original docs:
 
-### Gazebo Simulator
+- laptop operation around `20-30 FPS`
+- Gazebo camera around `30 Hz`
+- Jetson deployment within a low-power envelope
 
-**See [GAZEBO_SIMULATOR.md](GAZEBO_SIMULATOR.md) for comprehensive guide.**
+## Jetson Notes
 
-Launch the drone in Gazebo with SLAM:
-```bash
-# Full simulation with visualization
-ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py gui:=true use_sim_time:=true
+This repository was documented for Jetson Orin Nano deployment. The condensed recommendations are:
 
-# Headless mode (faster for testing)
-ros2 launch pseudo_rgbd_slam slam_gazebo.launch.py gui:=false use_sim_time:=true
-```
+- use ROS 2 Humble on Ubuntu 22.04 / JetPack-compatible base system
+- prefer a reduced-power operating mode when thermal or battery limits matter
+- keep RViz off-device when possible to save CPU and memory
+- benchmark with recorded datasets before field use
+- verify camera and IMU devices independently before launching the full stack
 
-**Features:**
-- Quadcopter drone model (1.2 kg, 30×30 cm frame)
-- Simulated 640×480 camera with 60° FOV
-- 6-DOF IMU with realistic noise models
-- Indoor room environment (10m × 10m × 3m)
-- Ground truth available for accuracy evaluation
-- Repeatable experiments with deterministic physics
+## ORB-SLAM3 Integration
 
-**Visualization (in separate terminal):**
-```bash
-ros2 launch pseudo_rgbd_slam rviz_slam.launch.py
-```
+The package contains:
 
-**Testing SLAM:**
-- Stationary: Validate sensors (camera tracking, IMU stability)
-- Static obstacles: Test obstacle avoidance constraints
-- Autonomous flight: Fly drone in circles (manually or script)
+- `include/pseudo_rgbd_slam/orb_adapter.h`
+- `src/orb_adapter.cpp`
+- `cmake/FindORB_SLAM3.cmake`
+- `scripts/install_orb_slam3.sh`
 
-Typical performance: 30 FPS camera, <100ms SLAM latency on laptop
-
-## Visualization & Debugging
-
-**See [RVIZ2_VISUALIZATION.md](RVIZ2_VISUALIZATION.md) for comprehensive guide.**
-
-Launch combined SLAM + visualization:
-```bash
-# Webcam input
-ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py source:=camera
-
-# Gazebo simulator
-ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py source:=gazebo gui:=true
-
-# Dataset playback
-ros2 launch pseudo_rgbd_slam slam_with_rviz.launch.py \
-  source:=dataset dataset_type:=tum dataset_path:=/path/to/dataset
-```
-
-**Visualization Dashboard includes:**
-- Real-time camera image display
-- SLAM trajectory visualization (green path)
-- Sparse feature map point clouds (3D points)
-- Robot model with sensor frames
-- TF transform tree visualization
-- Ground truth comparison support
-- Performance: 10-20% CPU overhead on laptop
-
-## Deployment
-
-### Jetson Orin Nano
-
-**See [JETSON_DEPLOYMENT.md](JETSON_DEPLOYMENT.md) for complete deployment guide.**
-
-Quick start:
-```bash
-# Flash JetPack 5.1.2+ (if not already done)
-# See JETSON_DEPLOYMENT.md for full JetPack installation
-
-# Install ROS 2 Humble for ARM64
-# Build and launch (see comprehensive guide below)
-```
-
-**Phase 9 Deliverables:**
-- **[JETSON_DEPLOYMENT.md](JETSON_DEPLOYMENT.md)** (1,200+ lines)
-  - Complete JetPack 5.1.2 flashing procedures
-  - ROS 2 Humble ARM64 installation
-  - Camera/IMU configuration
-  - Power management (<12W envelope)
-  - Performance tuning & optimization
-  - Benchmarking results and interpretation
-  - Troubleshooting guide for Jetson
-
-- **[SYSTEM_INTEGRATION.md](SYSTEM_INTEGRATION.md)** (1,000+ lines)
-  - Complete system architecture diagrams
-  - Multi-platform deployment (laptop vs Jetson)
-  - Component integration details (camera, IMU, SLAM, visualization)
-  - Integration test matrix (10 tests total)
-  - Network setup and remote monitoring
-  - 4-week deployment timeline
-  - Production deployment readiness checklist
-
-- **[PHASE_9_REPORT.md](PHASE_9_REPORT.md)** - Phase completion report with project statistics
-
-### Build with CUDA support (Optional)
+Use ORB-SLAM3 by building with:
 
 ```bash
 colcon build --packages-select pseudo_rgbd_slam \
-  -DENABLE_CUDA=ON
+  --cmake-args -DUSE_ORB_SLAM3=ON -DORB_SLAM3_ROOT=/path/to/ORB_SLAM3
 ```
 
-## Performance Targets
+Without it, the code still builds and uses the internal SLAM path.
 
-| Metric | Laptop | Jetson Orin |
-|--------|--------|------------|
-| Frame rate | 20-30 FPS | 20-30 FPS |
-| Latency | <150ms | <100ms |
-| CPU usage | ~40% (single core) | <80% |
-| Memory | <500MB | <400MB |
-| Power | N/A | <12W |
-| Drift (10 min flight) | N/A | <2% |
+## Message Interface
 
-## Dataset Evaluation
+Custom message:
 
-### TUM RGB-D
+- `msg/OdometryWithQuality.msg`
+
+Core publishers and consumers in the package revolve around:
+
+- camera images
+- camera info
+- IMU data
+- odometry
+- sparse map output
+
+## Development Status
+
+The removed phase reports described a completed staged implementation covering:
+
+1. ROS 2 package scaffolding
+2. ORB-SLAM3 integration scaffolding
+3. Build and test validation
+4. Camera calibration workflow
+5. Gazebo simulator integration
+6. Dataset playback support
+7. RViz visualization setup
+8. Testing and benchmarking utilities
+9. Jetson deployment and system integration
+
+## Quick Checks
+
+List topics:
 
 ```bash
-# List dataset info
-python3 scripts/dataset_player.py /path/to/tum_dataset --list_only
-
-# Evaluate ATE
-python3 scripts/evaluate_ate.py estimated_traj.txt ground_truth.txt
+ros2 topic list
 ```
 
-### EuRoC
+Check camera rate:
 
-## References
+```bash
+ros2 topic hz /camera/image_raw
+```
 
-- **ORB-SLAM3**: Campos et al., "ORB-SLAM3: An Open-Source Visual SLAM System for Monocular, Stereo, and RGB-D Cameras", IEEE TPAMI 2021.
-- **IMU Pre-integration**: Forster et al., "On-Manifold Preintegration for Real-Time Visual–Inertial Odometry", IJRR 2016.
-- **Drone SLAM**: Lowe et al., "Real-time monocular object-slam", RSS 2016.
+View one map message:
 
-## License
+```bash
+ros2 topic echo /slam/keyframe_map -n 1
+```
 
-BSD-3-Clause
+## Notes
 
-## Authors
-
-Research Engineer - Drone Company
+- This repository currently includes generated `build/`, `install/`, and `log/` directories in the workspace.
+- Some helper scripts are intended to be run directly with `python3 scripts/...`.
+- This README replaces the previous phase reports and topic-specific Markdown guides with one condensed reference.

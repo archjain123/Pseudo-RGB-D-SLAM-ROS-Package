@@ -148,6 +148,13 @@ class SLAMManager {
    * @brief Update pose from tracked features
    */
   void UpdatePose();
+
+  /**
+   * @brief Lightweight motion estimate for visualization from feature flow
+   */
+  void UpdatePoseFromMatches(const std::vector<cv::DMatch>& matches,
+                             const std::vector<cv::KeyPoint>& keypoints,
+                             double timestamp);
   
   /**
    * @brief Create a keyframe if threshold met

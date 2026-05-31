@@ -1,0 +1,2 @@
+[INFO] [1780238692.683462393] [imu_node]: IMU node initialized (placeholder)
+[INFO] [1780238704.389323240] [rclcpp]: signal_handler(SIGINT/SIGTERM)

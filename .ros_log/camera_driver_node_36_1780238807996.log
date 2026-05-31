@@ -1,0 +1,3 @@
+[ERROR] [1780238808.112334940] [camera_driver]: Failed to open camera at index 0
+[INFO] [1780238808.112572402] [camera_driver]: Camera driver node initialized for camera index 0
+[INFO] [1780238812.570045591] [rclcpp]: signal_handler(SIGINT/SIGTERM)
